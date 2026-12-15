@@ -1,3 +1,5 @@
+"""Moves the later Quake III arenas (q3dm9 to q3dm16) take to stand open as the real ones do."""
+
 def vista(face: int, along: float, floor: int) -> Port;
 def rising_bays(build: Raising, one: int, two: int, y0: int, x1: int, y1: int);
 def bay_floor(x: int, one: int, two: int) -> int;

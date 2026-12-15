@@ -1,3 +1,5 @@
+"""Tests of the studio's instance."""
+
 def about(a: float, b: float) -> bool;
 def bench -> list[MapItem];
 

@@ -1,3 +1,5 @@
+"""A floor, a button that opens a door, and monsters for some skills only."""
+
 def yard -> Scene;
 
 def classes(found: list[Item]) -> list[str];

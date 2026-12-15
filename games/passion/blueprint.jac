@@ -1,3 +1,5 @@
+"""Blueprints: an original level read back as a grid of Passion's cells, so its stretches can be raised again."""
+
 import math;
 
 glob BP_SOLID: int = 0,

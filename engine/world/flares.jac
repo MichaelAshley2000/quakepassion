@@ -1,3 +1,5 @@
+"""Q3 light flares (tr_flares.c): the glare a bright light leaves in the eye."""
+
 edge HasFlare: World --> LightFlare {}
 
 glob FLARE_DEPTH_SLACK: float = 24.0;

@@ -1,3 +1,5 @@
+"""Tests of loose ends."""
+
 test "a used killbox telefrags everything inside it and nothing outside" {
     world = World();
     collision = CollisionMap();

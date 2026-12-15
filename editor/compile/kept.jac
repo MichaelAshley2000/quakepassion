@@ -1,3 +1,5 @@
+"""What a bake added to a compiled level, kept apart from the level."""
+
 obj KeptBake {
     has mark: str = "",
         face_count: int = 0,

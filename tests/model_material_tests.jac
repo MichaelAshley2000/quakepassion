@@ -1,3 +1,5 @@
+"""Tests of model material."""
+
 import io;
 import struct;
 import from zipfile { ZipFile }

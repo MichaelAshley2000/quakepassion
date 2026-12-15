@@ -1,3 +1,5 @@
+"""Shots striking walls: each game's ricochet sounds and Q3's impact marks."""
+
 def wall_map -> CollisionMap;
 
 test "each game's shots ricochet with its own odds and sounds" {

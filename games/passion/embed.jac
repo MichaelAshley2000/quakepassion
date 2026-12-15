@@ -1,3 +1,5 @@
+"""Re-embedding and splicing."""
+
 import math;
 
 glob EMBED_BLOCK: float = 64.0,

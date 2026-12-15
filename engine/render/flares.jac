@@ -1,3 +1,5 @@
+"""Drawing Q3 light flares (tr_flares.c RB_RenderFlares)."""
+
 import math;
 
 obj FlareCvars {

@@ -1,3 +1,5 @@
+"""Render-side pieces of the lighting and effects work that need no window."""
+
 import struct;
 
 test "a rotating sky turns counter-clockwise about its axis as glRotatef does" {

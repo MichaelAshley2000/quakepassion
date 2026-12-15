@@ -1,3 +1,5 @@
+"""Read every original level's own palette and write it as the kits its prefabs are raised in."""
+
 import os;
 import time;
 def kit_face_area(face: Face) -> float;

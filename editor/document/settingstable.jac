@@ -1,3 +1,5 @@
+"""The studio's settings as a table."""
+
 obj Setting {
     has name: str,
         subject: str,

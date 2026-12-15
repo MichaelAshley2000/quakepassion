@@ -1,3 +1,5 @@
+"""Meshes built from shapes: boxes, tubes, cones, balls, rings, turned profiles and extruded outlines."""
+
 import math;
 
 obj Frame {

@@ -1,3 +1,5 @@
+"""Tests of collision."""
+
 def halfspace(normal: Vec3, distance: float) -> HullCell;
 
 def floor_map -> CollisionMap;

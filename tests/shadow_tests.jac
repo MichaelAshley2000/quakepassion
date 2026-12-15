@@ -1,3 +1,5 @@
+"""Q3 blob shadows: CG_PlayerShadow's trace and temporary mark."""
+
 import math;
 def shadow_floor -> CollisionMap;
 def standing_bot(world: World, x: float, height: float) -> Opponent;

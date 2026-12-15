@@ -1,3 +1,5 @@
+"""The studio's document is a graph."""
+
 import math;
 
 edge Holds: Scene --> Item {}

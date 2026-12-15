@@ -1,3 +1,5 @@
+"""Map-wide bot navigation over the original AAS data."""
+
 import math;
 
 glob UNREACHED: int = 1000000000;

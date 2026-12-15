@@ -1,3 +1,5 @@
+"""The router's view of a level graph."""
+
 def graph_aas(atlas: LevelGraph, tree_from: Aas | None = None) -> Aas;
 def graph_from_aas(aas: Aas, level: Level) -> LevelGraph;
 def route_time(mesh: NavMesh, origin: Vec3, goal: Vec3) -> int;

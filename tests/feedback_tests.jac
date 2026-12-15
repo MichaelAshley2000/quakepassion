@@ -1,3 +1,5 @@
+"""Tests of feedback."""
+
 import math;
 
 test "shotgun wall feedback preserves pellet damage events and expires" {

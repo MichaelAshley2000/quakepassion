@@ -1,3 +1,5 @@
+"""Frames draw bodies between their last two physics ticks."""
+
 import math;
 
 test "a body is drawn alpha of the way from its tick-start pose" {

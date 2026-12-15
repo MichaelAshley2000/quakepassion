@@ -1,3 +1,5 @@
+"""Paths as wholes: from any corner of a path, every corner it leads to and is led to from, picked or moved together."""
+
 def path_of(items: list[Item], begun: list[Item]) -> list[Item];
 
 obj Paths(StudioTool) {

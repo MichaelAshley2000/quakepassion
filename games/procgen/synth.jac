@@ -1,3 +1,5 @@
+"""Sounds made from numbers, in the manner of the small effect synthesizers (sfxr and its kin)."""
+
 import math;
 
 obj Wave {

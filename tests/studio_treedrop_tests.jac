@@ -1,3 +1,5 @@
+"""Run frames until the scripted steps are played, plus one to settle."""
+
 def play(stage: Stage, source: UiSource);
 
 test "a row carried onto another row of its list asks for the drop, with both" {

@@ -1,3 +1,5 @@
+"""Tests of the studio's archive."""
+
 import os;
 import tempfile;
 import from zipfile { ZipFile }

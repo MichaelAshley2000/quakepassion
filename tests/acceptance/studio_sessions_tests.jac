@@ -1,3 +1,5 @@
+"""Drive the studio in the real game and check what it did, a test a session:"""
+
 import os;
 import shutil;
 import subprocess;

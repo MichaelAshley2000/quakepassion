@@ -1,3 +1,5 @@
+"""Tests of arena match."""
+
 glob ARENAS: str = """
 {
 map         "q3dm0"

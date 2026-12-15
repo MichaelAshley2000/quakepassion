@@ -1,3 +1,5 @@
+"""Render interpolation between fixed physics ticks."""
+
 import math;
 
 glob TELEPORT_SPAN: float = 100.0;

@@ -1,3 +1,5 @@
+"""The keyboard and mouse buttons as a graph of keys (keys.c, cl_keys.c)."""
+
 import from raylib {
     GetCharPressed,
     GetMouseWheelMove,

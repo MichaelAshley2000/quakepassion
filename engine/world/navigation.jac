@@ -1,3 +1,5 @@
+"""Bounded ground routes using the same hull and steps as actor movement."""
+
 import math;
 def waypoint_reached(point: Vec3, origin: Vec3, loose: bool) -> bool;
 

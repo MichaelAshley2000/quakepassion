@@ -1,3 +1,5 @@
+"""Tests of passion arsenal."""
+
 def held(player: Player, kinds: list[str]);
 
 test "a Passion arsenal holds every game's weapons, numbered apart and held by name" {

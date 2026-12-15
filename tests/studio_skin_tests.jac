@@ -1,3 +1,5 @@
+"""Tests of the studio's skin."""
+
 def about(a: float, b: float, slack: float = 0.001) -> bool;
 def sheet -> Mesh;
 

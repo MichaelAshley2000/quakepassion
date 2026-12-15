@@ -1,3 +1,5 @@
+"""The command shell (cmd.c, cvar.c)."""
+
 edge Declares: Shell --> ConsoleName {}
 
 node Command(ConsoleName) {

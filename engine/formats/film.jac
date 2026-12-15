@@ -1,3 +1,5 @@
+"""What the cinematic player (engine/core/cinematic.jac) plays."""
+
 obj FilmPicture {
     has pixels: bytes = b"",
         palette: bytes = b"",

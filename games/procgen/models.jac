@@ -1,3 +1,5 @@
+"""Models made by code: pickups, weapons, projectiles, gibs, powerups, keys, flames and level dressing."""
+
 import math;
 import struct;
 

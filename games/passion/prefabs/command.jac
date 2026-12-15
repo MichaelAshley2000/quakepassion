@@ -1,3 +1,5 @@
+"""Prefabs drawn from Quake II's command, the Command Center."""
+
 glob COMMAND: str = "q2:command";
 
 glob COMMAND_FOES: FoeMix = FoeMix(

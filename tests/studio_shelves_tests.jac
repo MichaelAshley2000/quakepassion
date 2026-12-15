@@ -1,3 +1,5 @@
+"""Tests of the studio's shelves."""
+
 test "a name with folders is kept inside its shelf" {
     assert shelf_name("props/crate") == "props/crate" and shelf_name("  crate ") == "crate";
     assert shelf_name("../../etc/passwd") == "etc/passwd"

@@ -1,3 +1,5 @@
+"""Tests of rune."""
+
 test "sigils union their flags, emit targets, and survive key clearing" {
     world = World();
     player = Player();

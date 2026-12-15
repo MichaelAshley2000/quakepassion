@@ -1,3 +1,5 @@
+"""Prefabs drawn from `end`, Shub-Niggurath's Pit."""
+
 glob END: str = "q1:end";
 
 glob END_FOES: FoeMix = FoeMix(

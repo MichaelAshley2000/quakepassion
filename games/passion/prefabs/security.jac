@@ -1,3 +1,5 @@
+"""Prefabs drawn from Quake II's security, Grid Control."""
+
 glob SECURITY: str = "q2:security";
 
 glob SECURITY_FOES: FoeMix = FoeMix(

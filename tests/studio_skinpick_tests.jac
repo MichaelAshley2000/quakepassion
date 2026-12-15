@@ -1,3 +1,5 @@
+"""Tests of the studio's skinpick."""
+
 test "a picture is drawn as large as fits, in the middle of its box" {
     assert skin_rect(168, 168, 64, 64) == [4, 4, 160, 160];
     assert skin_rect(168, 168, 128, 64) == [4, 44, 160, 80];

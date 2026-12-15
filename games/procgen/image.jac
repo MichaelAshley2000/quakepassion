@@ -1,3 +1,5 @@
+"""Colour pictures made from fields: three channels and a coverage, each from 0 to 1."""
+
 obj Rgb {
     has r: float = 0.0,
         g: float = 0.0,

@@ -1,3 +1,5 @@
+"""Tests of the studio's layhandle."""
+
 def about(a: float, b: float, slack: float = 0.001) -> bool;
 
 def near(a: Vec3, b: Vec3, slack: float = 0.001) -> bool;

@@ -1,3 +1,5 @@
+"""Tests of the studio's assembly."""
+
 def near(a: Vec3, b: Vec3, slack: float = 0.001) -> bool;
 def piece(name: str, at: Vec3, frames: int, tags: list[list[ModelTag]] = []) -> AnimatedModel;
 def tag(name: str, at: Vec3, turned: bool = False) -> ModelTag;

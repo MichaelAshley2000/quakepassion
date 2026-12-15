@@ -1,3 +1,5 @@
+"""Typed inventory slots shared by player and non-player actors."""
+
 edge InventorySlot: Inventory --> ItemStack {}
 
 node Inventory {}

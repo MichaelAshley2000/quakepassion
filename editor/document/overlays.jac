@@ -1,3 +1,5 @@
+"""What a brush is for, when it is not a wall."""
+
 glob UNSEEN_WORDS: dict[str, str] = {
     "clip": "clip",
     "playerclip": "clip",

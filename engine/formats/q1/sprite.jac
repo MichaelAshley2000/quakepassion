@@ -1,3 +1,5 @@
+"""Quake SPR sprites (spritegn.h): an IDSP version 1 header, then single or grouped paletted frames, index 255 transparent."""
+
 obj SpriteImage {
     has frame: SpriteFrame,
         image: Texture;

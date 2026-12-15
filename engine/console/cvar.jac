@@ -1,3 +1,5 @@
+"""Console variables (cvar.c)."""
+
 glob CVAR_ARCHIVE: int = 1,
      CVAR_ROM: int = 64,
      CVAR_USER_CREATED: int = 128;

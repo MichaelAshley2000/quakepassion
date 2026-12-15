@@ -1,3 +1,5 @@
+"""Q3 blob shadows (cg_players.c CG_PlayerShadow, cg_shadows 1)."""
+
 import math;
 
 glob SHADOW_DISTANCE: float = 128.0,

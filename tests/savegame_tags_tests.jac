@@ -1,3 +1,5 @@
+"""Tests of savegame tags."""
+
 test "every snapshot record type restores alongside all the others" {
     world = World();
     world +>:HasPickup:+> Pickup(rule=PickupRule(kind="shells", amount=1, capacity=9, model=""));

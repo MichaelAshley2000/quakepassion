@@ -1,3 +1,5 @@
+"""Tests of the studio's needs."""
+
 test "a sound field names a file by its game's rules" {
     assert sound_file("q1", "ambience/fire1.wav") == "sound/ambience/fire1.wav";
     assert sound_file("q2", "world/amb10.wav") == "sound/world/amb10.wav";

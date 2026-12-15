@@ -1,3 +1,5 @@
+"""Prefabs drawn from Quake III's q3dm13, Lost World."""
+
 glob Q3DM13: str = "q3:q3dm13",
      Q3DM13_LIGHT: list[str] = ["monster_dog", "monster_ogre"],
      Q3DM13_HEAVY: list[str] = ["monster_shambler"];

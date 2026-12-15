@@ -1,3 +1,5 @@
+"""Tests of shoot door."""
+
 test "campaign shot doors wait for damage and fire targets at the start of travel" {
     for game in ["q1", "q2"] {
         f = DoorFixture();

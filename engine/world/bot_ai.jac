@@ -1,3 +1,5 @@
+"""Q3 bot AI after ai_dmnet.c and ai_dmq3.c BotDeathmatchAI."""
+
 import math;
 
 glob BOT_THINK_TIME: float = 0.1,

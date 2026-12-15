@@ -1,3 +1,5 @@
+"""Tests of attack timing."""
+
 test "enforcer burst has windup and resumes without replay after saving" {
     world = World();
     level = Level(name="timing");

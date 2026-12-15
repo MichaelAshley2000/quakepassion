@@ -1,3 +1,5 @@
+"""What a search asks for, read from the words typed, and whether a file or a texture answers it."""
+
 obj Search {
     has words: list[str] = [],
         kind: str = "",

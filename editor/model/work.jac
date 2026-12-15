@@ -1,3 +1,5 @@
+"""A model's work file: everything the editor knows of a model, as text a line at a time."""
+
 def:priv work_number(value: float) -> str;
 
 def:priv work_spots(points: list[Vec3]) -> str;

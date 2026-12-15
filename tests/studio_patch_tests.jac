@@ -1,3 +1,5 @@
+"""Tests of the studio's patch."""
+
 import math;
 
 def near(a: float, b: float, slack: float = 0.5) -> bool;

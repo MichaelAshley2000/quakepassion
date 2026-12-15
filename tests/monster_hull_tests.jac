@@ -1,3 +1,5 @@
+"""Monsters move with their own box."""
+
 def gap_room -> CollisionMap;
 
 def supertank -> Opponent;

@@ -1,3 +1,5 @@
+"""Duplicators as part of the scene's graph."""
+
 node Images {
     has mark: str = "",
         sets: list[list[list[Side]]] = [];

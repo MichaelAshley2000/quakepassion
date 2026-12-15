@@ -1,3 +1,5 @@
+"""Tests of hell knight."""
+
 import math;
 
 test "hell knight fires six distinct directions after windup" {

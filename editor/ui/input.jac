@@ -1,3 +1,5 @@
+"""One frame of pointer and key input for the studio's interface."""
+
 import from raylib { GetMouseWheelMove, GetMouseX, GetMouseY, IsMouseButtonDown }
 
 obj UiInput {

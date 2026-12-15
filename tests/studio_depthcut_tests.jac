@@ -1,3 +1,5 @@
+"""Tests of the studio's depthcut."""
+
 import math;
 
 test "a band of depth is cut as distances along the line of sight" {

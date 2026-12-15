@@ -1,3 +1,5 @@
+"""Q1/Q2 walls and Q2 destructible brushes using shared geometry and damage."""
+
 edge HasBrush: World --> BrushObject {}
 
 node BrushObject {

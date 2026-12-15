@@ -1,3 +1,5 @@
+"""Tests of format compat."""
+
 import os;
 import struct;
 import tempfile;

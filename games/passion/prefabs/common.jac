@@ -1,3 +1,5 @@
+"""Shapes the hand-made prefabs share, drawn in a prefab's own cells through its `Raising`."""
+
 def stair(build: Raising, x: int, y: int, z: int, direction: int, steps: int, width: int);
 def apart(box: list[int], clear: list[list[int]]) -> bool;
 def pillars(

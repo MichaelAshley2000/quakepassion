@@ -1,3 +1,5 @@
+"""Tests of the studio's brush."""
+
 import math;
 
 def close(a: float, b: float) -> bool;

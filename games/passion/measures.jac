@@ -1,3 +1,5 @@
+"""What the originals measure, for levels drawn from them to keep their scale."""
+
 glob ORIGINAL_MEASURES: dict[str, list[float]] = {
     "e1m1": [23.0, 0.59],
     "e1m2": [27.0, 0.35],

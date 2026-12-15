@@ -1,3 +1,5 @@
+"""How the games' own surfaces are toned, family by family."""
+
 glob FAMILY_TONES: dict[str, dict[str, list[float]]] = {
     "q1": {
         "blank": [0.324, 0.294, 0.276, 0.300, 0.016],

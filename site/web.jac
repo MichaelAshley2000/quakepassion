@@ -1,3 +1,5 @@
+"""The web page: the game picker and the canvas the game runs in."""
+
 import from "@jac/runtime" { mount }
 import from "@jac/wasm_host" { canvas_host, run_program }
 import "./site.css";

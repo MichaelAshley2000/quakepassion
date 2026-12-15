@@ -1,3 +1,5 @@
+"""Tests of actor body integration."""
+
 test "a hit remembers the shooter's stance along with their position" {
     world = World();
     player = Player(pos=Vec3(z=-2.0), crouched=True);

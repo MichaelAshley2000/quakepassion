@@ -1,3 +1,5 @@
+"""Families: how a name finds its recipe."""
+
 node Families {}
 
 node Family {

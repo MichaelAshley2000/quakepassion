@@ -1,3 +1,5 @@
+"""Native Quake I/II/III and generated Passion expeditions."""
+
 import sys;
 
 with entry {

@@ -1,3 +1,5 @@
+"""Tests of weapon."""
+
 test "original loadouts require owned weapons and grant appropriate starting ammo" {
     for game in ["q1", "q2", "q3"] {
         player = Player();

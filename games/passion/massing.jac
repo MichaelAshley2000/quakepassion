@@ -1,3 +1,5 @@
+"""The massing: the level as a grid of cells, each solid or the air of one room or corridor."""
+
 import math;
 
 glob CELL: float = 32.0,

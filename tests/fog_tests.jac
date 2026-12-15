@@ -1,3 +1,5 @@
+"""Tests of fog."""
+
 test "Q3 fog shaders, density and coordinates follow the original renderer" {
     shaders = model_materials(
         "textures/sfx/q3dm9fog\n"

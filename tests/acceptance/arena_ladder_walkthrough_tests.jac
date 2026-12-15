@@ -1,3 +1,5 @@
+"""Walk Q3's single-player ladder through the real game loop."""
+
 import os;
 import time;
 def mover_note(

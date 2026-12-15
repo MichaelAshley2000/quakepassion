@@ -1,3 +1,5 @@
+"""Animated and switchable light styles (Q1 world.qc, Q2 g_spawn.c SP_worldspawn)."""
+
 glob STYLE_PATTERNS: list[str] = [
     "m",
     "mmnmmommommnonmmonqnmmo",

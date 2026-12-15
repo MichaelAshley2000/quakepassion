@@ -1,3 +1,5 @@
+"""Tests of item drop."""
+
 def armor(x: float) -> Pickup;
 
 def tick(world: World, player: Player, seconds: float);

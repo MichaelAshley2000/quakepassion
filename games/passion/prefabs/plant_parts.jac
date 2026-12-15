@@ -1,3 +1,5 @@
+"""Set-pieces Quake II's plant and base levels share: charges, sparking panels, stashes and hurting liquid."""
+
 def open_ways(build: Raising, space: Space, prefab: Prefab);
 def taken_way(prefab: Prefab, index: int) -> bool;
 def charges(build: Raising, cue: Cue, points: list[list[float]], gap: float = 0.3);

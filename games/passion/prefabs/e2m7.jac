@@ -1,3 +1,5 @@
+"""Prefabs drawn from e2m7, Underearth."""
+
 import math;
 
 glob E2M7: str = "q1:e2m7";

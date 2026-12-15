@@ -1,3 +1,5 @@
+"""Q2 and Q3 area portals: the map's areas and portals as a graph, and what a shut portal seals off."""
+
 def row_of_areas -> Bsp;
 
 def test_door(entity: int) -> Door;

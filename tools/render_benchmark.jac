@@ -1,3 +1,5 @@
+"""Render benchmark: frame time and per-stage render cost on original maps."""
+
 import os;
 import math;
 import time;

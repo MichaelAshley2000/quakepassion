@@ -1,3 +1,5 @@
+"""Tests of player rig."""
+
 import math;
 
 glob SARGE_ROWS: list[list[float]] = [

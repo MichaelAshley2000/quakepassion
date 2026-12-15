@@ -1,3 +1,5 @@
+"""Tests of arena contact index."""
+
 test "arena contacts do not sweep pickups through a teleport jump" {
     world = World();
     volume = CollisionMap();

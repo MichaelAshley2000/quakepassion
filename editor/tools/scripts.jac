@@ -1,3 +1,5 @@
+"""A project's scripts: Jac walkers written beside the project and run on the level as a graph."""
+
 import os;
 
 obj ScriptRun {

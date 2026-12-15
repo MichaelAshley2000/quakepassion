@@ -1,3 +1,5 @@
+"""Tests of the studio's chords."""
+
 test "a chord is its modifiers, in either order, and the word for its key" {
     assert chord_parts("k") == ("", "k") and chord_parts("Ctrl+K") == ("ctrl+", "K");
     assert chord_parts("shift+ctrl+F5") == ("ctrl+shift+", "F5")

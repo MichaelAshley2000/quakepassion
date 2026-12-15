@@ -1,3 +1,5 @@
+"""Tests of train."""
+
 test "all train formats carry riders and synchronize render and collision transforms" {
     for game in ["q1", "q2", "q3"] {
         f = train_fixture(game);

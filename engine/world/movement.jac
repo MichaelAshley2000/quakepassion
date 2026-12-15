@@ -1,3 +1,5 @@
+"""Shared fixed-step walking over the collision query interface, played by each game's own movement rules."""
+
 import math;
 def unstick(collision: CollisionMap, origin: Vec3) -> Vec3;
 

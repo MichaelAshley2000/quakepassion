@@ -1,3 +1,5 @@
+"""Prefabs drawn from Quake II's fact2, the Processing Plant, where the Strogg process their captives."""
+
 glob FACT2: str = "q2:fact2";
 
 glob FACT2_FOES: FoeMix = FoeMix(

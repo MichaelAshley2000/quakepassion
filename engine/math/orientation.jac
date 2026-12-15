@@ -1,3 +1,5 @@
+"""Orthonormal model frames: local +X forward, +Y left and +Z up."""
+
 import math;
 
 obj Basis {

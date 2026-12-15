@@ -1,3 +1,5 @@
+"""The effect scene's instanced quads and its one walk over a world's effects."""
+
 import struct;
 
 def quad(queue: EffectQuads, texture: int, blend: int, x: float);

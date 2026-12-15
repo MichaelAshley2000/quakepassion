@@ -1,3 +1,5 @@
+"""Tests of console bindings."""
+
 import os;
 def run_config(shell: Shell, keyboard: Keyboard, controls: Controls, text: str) -> list[list[str]];
 

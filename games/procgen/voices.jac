@@ -1,3 +1,5 @@
+"""Speech made by code: the words the games' announcers say, spoken by a formant synthesizer."""
+
 import math;
 
 obj Band {

@@ -1,3 +1,5 @@
+"""Prefabs drawn from Quake III's q3tourney2, The Proving Grounds."""
+
 glob Q3TOURNEY2: str = "q3:q3tourney2",
      Q3TOURNEY2_LIGHT: list[str] = ["monster_knight", "monster_ogre"],
      Q3TOURNEY2_HEAVY: list[str] = ["monster_hell_knight"];

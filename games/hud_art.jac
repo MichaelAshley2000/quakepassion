@@ -1,3 +1,5 @@
+"""Load each game's original status bar art into the HUD renderer."""
+
 glob Q2_WEAPON_PICS: dict[str, str] = {
     "blaster": "w_blaster",
     "shotgun": "w_shotgun",

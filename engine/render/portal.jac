@@ -1,3 +1,5 @@
+"""An offscreen view through a Q3 portal or mirror."""
+
 import from raylib {
     GetRenderHeight,
     GetRenderWidth,

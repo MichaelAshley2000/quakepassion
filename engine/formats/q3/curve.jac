@@ -1,3 +1,5 @@
+"""Quake III patch meshes for drawing (tr_curve.c, and tr_bsp.c's stitching)."""
+
 import math;
 
 glob CURVE_GRID_LIMIT: int = 65;

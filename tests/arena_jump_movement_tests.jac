@@ -1,3 +1,5 @@
+"""Tests of arena jump movement."""
+
 test "arena route jump is executed through the shared movement integrator" {
     world = World();
     collision = jump_gap();

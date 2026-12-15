@@ -1,3 +1,5 @@
+"""Tests of crouch."""
+
 def corridor(game: str) -> CollisionMap;
 
 test "crouching clears a low tunnel and cannot stand inside its ceiling" {

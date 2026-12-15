@@ -1,3 +1,5 @@
+"""Decorative map models (torches, flames, lamps, bodies, banners) that animate on the world clock."""
+
 edge HasFixture: World --> Fixture {}
 
 edge Hums: Fixture --> Speaker {}

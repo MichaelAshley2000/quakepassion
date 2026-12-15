@@ -1,3 +1,5 @@
+"""Tests of clock."""
+
 test "Q2 clocks count down into their readout glyphs and fire when they run out" {
     assert clock_text(0, 5) == " 5"
         and clock_text(1, 65) == " 1:05"

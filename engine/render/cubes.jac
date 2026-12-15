@@ -1,3 +1,5 @@
+"""Instanced solid cubes: impact particles and plain projectile markers."""
+
 import os;
 import struct;
 

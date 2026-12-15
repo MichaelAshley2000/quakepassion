@@ -1,3 +1,5 @@
+"""Game-level sources feed the same runtime world and renderer."""
+
 import os;
 def override_folder -> str;
 def override_path(game: str, name: str) -> str;

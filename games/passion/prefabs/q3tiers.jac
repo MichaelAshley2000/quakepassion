@@ -1,3 +1,5 @@
+"""Moves Quake III's arenas are built of, shared by the arena modules from q3dm9 to q3dm16."""
+
 import math;
 def keep_box(build: Raising, space: Space, x0: int, y0: int, x1: int, y1: int, z: int);
 def deck(build: Raising, x0: int, y0: int, x1: int, y1: int, z: int);

@@ -1,3 +1,5 @@
+"""Tests of the studio's prefab."""
+
 def about(a: float, b: float) -> bool;
 def post -> list[MapItem];
 

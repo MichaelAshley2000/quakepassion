@@ -1,3 +1,5 @@
+"""Quake III patch collision: cm_patch.c facets from the control grid."""
+
 glob PATCH_TEST_MINS: Vec3 = Vec3(x=-15.0, y=-15.0, z=-24.0),
      PATCH_TEST_MAXS: Vec3 = Vec3(x=15.0, y=15.0, z=32.0),
      Q3_PROFILE: MovementProfile = movement_profile("q3");

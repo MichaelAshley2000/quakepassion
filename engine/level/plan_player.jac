@@ -1,3 +1,5 @@
+"""The player bot: the player's own body played by the level's plan, through the same `Intent` input makes."""
+
 import math;
 
 glob PLAY_THINK: float = 0.1,

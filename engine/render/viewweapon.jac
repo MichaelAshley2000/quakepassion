@@ -1,3 +1,5 @@
+"""Camera-relative original weapons using the shared animated model renderer."""
+
 import math;
 
 import from raylib { Matrix, rlGetMatrixProjection, rlSetMatrixProjection }

@@ -1,3 +1,5 @@
+"""What a played game holds besides its player, called over."""
+
 walker LiveRoll {
     has opponents: list[Opponent] = [],
         doors: list[Door] = [],

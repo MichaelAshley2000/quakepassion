@@ -1,3 +1,5 @@
+"""Tests of Q2 roster."""
+
 test "berserker spike and club have different windups and damage" {
     for seed in [1, 30000] {
         rule = enemy_rule("q2", "monster_berserk");

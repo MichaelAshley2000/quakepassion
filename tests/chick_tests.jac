@@ -1,3 +1,5 @@
+"""Tests of chick."""
+
 test "chick rocket winds up and saved release deals direct damage only once" {
     rule = enemy_rule("q2", "monster_chick");
     assert rule is not None;

@@ -1,3 +1,5 @@
+"""Tests of the studio's finding."""
+
 test "a search is words, and a kind, a game, a tag and a size when they are said" {
     asked = search_of("Wall kind:images game:Quake2 metal");
     assert asked.words == ["wall", "metal"]

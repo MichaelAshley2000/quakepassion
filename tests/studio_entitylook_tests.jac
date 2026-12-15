@@ -1,3 +1,5 @@
+"""Tests of the studio's entitylook."""
+
 import math;
 
 def close(a: Vec3, b: Vec3) -> bool;

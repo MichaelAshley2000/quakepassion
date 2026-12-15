@@ -1,3 +1,5 @@
+"""Tests of the studio's liveroll."""
+
 test "a world's opponents, doors and pickups are called over in the order it keeps them" {
     world = World();
     ogre = Opponent(pos=Vec3(x=64.0, y=-32.0, z=24.0), health=200);

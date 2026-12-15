@@ -1,3 +1,5 @@
+"""Tests of the studio's sound."""
+
 import math;
 import struct;
 

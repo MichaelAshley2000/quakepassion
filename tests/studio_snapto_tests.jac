@@ -1,3 +1,5 @@
+"""Tests of the studio's snapto."""
+
 def near(a: Vec3, b: Vec3) -> bool;
 
 test "a point is inside a loop drawn round it, whatever the loop's shape" {

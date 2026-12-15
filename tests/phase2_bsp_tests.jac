@@ -1,3 +1,5 @@
+"""BSP boundary and visibility tests; no proprietary assets needed."""
+
 import struct;
 
 test "PVS bits address leaves starting at one" {

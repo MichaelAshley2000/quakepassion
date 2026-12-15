@@ -1,3 +1,5 @@
+"""Q1/Q2 model lighting from the world's lightmaps (R_LightPoint) and each game's shading rules."""
+
 import math;
 import struct;
 def floor_source(tiled: bool = False, channels: int = 1) -> BspLightPoint;

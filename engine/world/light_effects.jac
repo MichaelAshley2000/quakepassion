@@ -1,3 +1,5 @@
+"""The dynamic lights of one frame, as each game's client makes them."""
+
 import math;
 
 glob DYNAMIC_LIGHT_LIMIT: int = 8;

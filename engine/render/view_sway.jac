@@ -1,3 +1,5 @@
+"""How moving the body sways the view and the gun, per game."""
+
 import math;
 
 obj ViewPlacement {

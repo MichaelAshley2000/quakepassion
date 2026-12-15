@@ -1,3 +1,5 @@
+"""Curated district palettes; source formats retain independent namespaces."""
+
 import os;
 
 glob FLOOR: int = 0,

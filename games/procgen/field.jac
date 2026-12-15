@@ -1,3 +1,5 @@
+"""Fields: a picture of numbers, one a texel, that every generated texture is built from."""
+
 import math;
 
 obj Field {

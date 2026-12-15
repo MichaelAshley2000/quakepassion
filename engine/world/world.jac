@@ -1,3 +1,5 @@
+"""The world is a graph."""
+
 obj Surface {
     has center: Vec3,
         size: Vec3,

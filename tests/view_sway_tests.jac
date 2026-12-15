@@ -1,3 +1,5 @@
+"""Each game's view bob, strafe roll and first-person gun placement."""
+
 import math;
 
 glob TICK: float = 1.0 / 120.0;

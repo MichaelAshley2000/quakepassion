@@ -1,3 +1,5 @@
+"""Phase 1 tests: math, clock, and."""
+
 def make_area(name: str, x0: float, x1: float) -> Area;
 
 def door_rect(x: float) -> AABB;

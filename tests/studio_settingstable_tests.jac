@@ -1,3 +1,5 @@
+"""Tests of the studio's settingstable."""
+
 test "every line of the table is a setting under a known subject, each name once" {
     table = settings_table();
     assert len(table) >= 30;

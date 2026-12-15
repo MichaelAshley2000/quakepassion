@@ -1,3 +1,5 @@
+"""Q2 scripted target entities (g_target.c) as activatable graph nodes."""
+
 import math;
 
 edge HasTarget: World --> TargetEvent {}

@@ -1,3 +1,5 @@
+"""Prefabs drawn from e4m3, the Elder God Shrine."""
+
 glob E4M3: str = "q1:e4m3";
 
 glob E4M3_FOES: FoeMix = FoeMix(

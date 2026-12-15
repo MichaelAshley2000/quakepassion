@@ -1,3 +1,5 @@
+"""Tests of navigation revision."""
+
 test "collision revisions invalidate cached support after a shared hull view moves it" {
     collision = CollisionMap();
     collision.add_box(

@@ -1,3 +1,5 @@
+"""Solving a level graph: the plan a player follows from where they stand, with what they hold, to the way out."""
+
 glob SOLVE_TOKEN_COST: float = 4000.0,
      SOLVE_MAYBE_SCALE: float = 3.0,
      SOLVE_DEADLY_COST: float = 20000.0,

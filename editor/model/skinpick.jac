@@ -1,3 +1,5 @@
+"""What a pointer on a skin's picture points at."""
+
 def skin_rect(room_w: int, room_h: int, wide: int, tall: int) -> list[int];
 def skin_place(rect: list[int], x: int, y: int) -> list[float];
 def place_nearest(uvs: list[float], u: float, v: float, reach: float) -> int;

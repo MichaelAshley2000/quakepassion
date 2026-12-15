@@ -1,3 +1,5 @@
+"""Tests of the studio's texwrite."""
+
 import struct;
 def greys -> bytes;
 def flat(width: int, height: int, red: int, green: int, blue: int) -> bytes;

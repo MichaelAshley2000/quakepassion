@@ -1,3 +1,5 @@
+"""Tests of navigation hull."""
+
 test "a visible passage narrower than the actor is not a ground route" {
     collision = CollisionMap();
     mins = Vec3(x=-16.0, y=-16.0, z=-24.0);

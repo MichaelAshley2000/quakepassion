@@ -1,3 +1,5 @@
+"""Reading a level graph off a loaded level."""
+
 import math;
 import os;
 import time;

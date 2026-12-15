@@ -1,3 +1,5 @@
+"""Campaign monsters chasing through the real combat tick."""
+
 import math;
 def chase_floor -> CollisionMap;
 

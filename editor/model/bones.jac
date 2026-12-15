@@ -1,3 +1,5 @@
+"""The arithmetic of bones."""
+
 import math;
 def:priv swung(vector: Vec3, axis: Vec3, angle: float) -> Vec3;
 def point_swung(point: Vec3, pivot: Vec3, axis: Vec3, degrees: float) -> Vec3;

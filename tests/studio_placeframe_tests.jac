@@ -1,3 +1,5 @@
+"""Tests of the studio's placeframe."""
+
 test "the frame holds the picture and every place, with a rim" {
     frame = place_frame([0.0, 0.0, 128.0, 64.0], 64.0, 64.0);
     assert frame == [-8.0, -8.0, 136.0, 72.0];

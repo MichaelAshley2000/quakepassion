@@ -1,3 +1,5 @@
+"""The original status bars, drawn from each game's own 2D art."""
+
 import math;
 
 import from raylib {

@@ -1,3 +1,5 @@
+"""Shared health and armor mutations, independent of input and rendering."""
+
 import math;
 
 walker Damage {

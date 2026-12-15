@@ -1,3 +1,5 @@
+"""What the arenas open to the sky share (q3dm17 to q3dm19, q3tourney3 and q3tourney6 above all)."""
+
 glob OPEN_AIR: int = 48,
      VOID_DROP: int = 26;
 def foot_shelf(

@@ -1,3 +1,5 @@
+"""Prefabs drawn from Quake II's fact3, the Sudden Death works."""
+
 glob FACT3: str = "q2:fact3";
 
 glob FACT3_FOES: FoeMix = FoeMix(

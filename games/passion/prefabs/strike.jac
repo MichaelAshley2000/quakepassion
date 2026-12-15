@@ -1,3 +1,5 @@
+"""Prefabs drawn from Quake II's strike, the Outlands."""
+
 glob STRIKE: str = "q2:strike";
 
 glob STRIKE_FOES: FoeMix = FoeMix(

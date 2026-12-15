@@ -1,3 +1,5 @@
+"""Brush-contact activation of named doors through shared graph relationships."""
+
 import math;
 
 edge HasTrigger: World --> TouchTrigger {}

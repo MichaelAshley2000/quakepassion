@@ -1,3 +1,5 @@
+"""Pain and death sequences: each monster's tables against the originals'."""
+
 glob ORIGINAL_SEQUENCES: dict[str, list[list[str]]] = {
     "q1:monster_army": [["6:-1:1", "13:21:25", "14:20:24"], ["10:0:0", "11:-29:29"]],
     "q1:monster_dog": [["6:0:0", "16:-44:44"], ["9:0:0", "9:0:0"]],

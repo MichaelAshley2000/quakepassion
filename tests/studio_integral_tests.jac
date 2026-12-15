@@ -1,3 +1,5 @@
+"""Tests of the studio's integral."""
+
 import math;
 
 def about(a: float, b: float, slack: float = 0.001) -> bool;

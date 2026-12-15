@@ -1,3 +1,5 @@
+"""Tests of enemy aim."""
+
 test "soldier delayed aim allows a fast strafe to dodge pellets" {
     rule = enemy_rule("q1", "monster_army");
     assert rule is not None;

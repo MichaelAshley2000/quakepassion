@@ -1,3 +1,5 @@
+"""Acceptance sweep: every map of every installed content pack loads, runs two seconds and renders."""
+
 import os;
 
 def sweep_maps;

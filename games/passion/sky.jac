@@ -1,3 +1,5 @@
+"""A made level's sky."""
+
 def:priv material_of(name: str) -> str;
 def sky_material(name: str, catalog: AssetCatalog) -> bool;
 def:priv chosen_material(

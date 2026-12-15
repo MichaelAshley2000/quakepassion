@@ -1,3 +1,5 @@
+"""A room: a floor, two walls, a door of one brush, a trigger and a start."""
+
 def room -> Scene;
 
 test "a swatch is a colour from the name with its grid drawn in" {

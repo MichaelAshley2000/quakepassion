@@ -1,3 +1,5 @@
+"""Tests of rotation."""
+
 def slab(collision: CollisionMap);
 
 def mover_bsp(fields: dict[str, str]) -> Bsp;

@@ -1,3 +1,5 @@
+"""Shared translating proximity doors. Unsupported activation stays static."""
+
 import math;
 
 edge HasDoor: World --> Door {}

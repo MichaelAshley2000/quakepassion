@@ -1,3 +1,5 @@
+"""Tests of render culling."""
+
 import math;
 
 test "model bounds preserve intersecting silhouettes at frustum edges" {

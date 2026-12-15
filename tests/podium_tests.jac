@@ -1,3 +1,5 @@
+"""Tests of podium."""
+
 import math;
 
 def body_model(name: str) -> PlayerRig;

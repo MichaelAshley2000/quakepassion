@@ -1,3 +1,5 @@
+"""Prefabs drawn from Quake II's jail4, the Torture Chambers."""
+
 glob JAIL4: str = "q2:jail4";
 
 glob JAIL4_FOES: FoeMix = FoeMix(

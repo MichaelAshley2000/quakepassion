@@ -1,3 +1,5 @@
+"""One renderer for adapted vertex-animated models, with explicit GPU ownership."""
+
 import math;
 import os;
 import struct;

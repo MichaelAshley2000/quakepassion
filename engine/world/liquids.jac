@@ -1,3 +1,5 @@
+"""Exact point-content queries for Q2/Q3 liquid brushes."""
+
 edge HasLiquid: LiquidSpace --> LiquidVolume {}
 
 node LiquidSpace {}

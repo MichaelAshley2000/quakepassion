@@ -1,3 +1,5 @@
+"""Prefabs drawn from e3m1, Termination Central."""
+
 glob E3M1: str = "q1:e3m1";
 
 glob E3M1_FOES: FoeMix = FoeMix(

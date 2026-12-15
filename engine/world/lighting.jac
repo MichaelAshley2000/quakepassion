@@ -1,3 +1,5 @@
+"""Static light graph, shadow queries and interpolated model illumination."""
+
 import math;
 
 node LightRig {}

@@ -1,3 +1,5 @@
+"""A starter project: a small lit room with a player's start in it, so Play has something to play at first."""
+
 glob STARTER_BOXES: list[tuple[Vec3, Vec3, bool]] = [
     (Vec3(x=-256.0, y=-256.0, z=0.0), Vec3(x=256.0, y=256.0, z=192.0), True),
     (Vec3(x=96.0, y=64.0, z=0.0), Vec3(x=160.0, y=128.0, z=40.0), False),

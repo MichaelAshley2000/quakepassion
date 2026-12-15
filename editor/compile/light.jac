@@ -1,3 +1,5 @@
+"""Light for a scene, from its own lights."""
+
 import math;
 
 obj BrushOccluder(Occluder) {

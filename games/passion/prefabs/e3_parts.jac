@@ -1,3 +1,5 @@
+"""Builders the modules of Quake's third episode share, for floors the way its levels break them."""
+
 def cross_wall(
     build: Raising,
     x: int,

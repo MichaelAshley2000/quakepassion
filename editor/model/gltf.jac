@@ -1,3 +1,5 @@
+"""Models written out and read in as glTF, the form engines and modelling programs trade in now."""
+
 import struct;
 
 obj Json {

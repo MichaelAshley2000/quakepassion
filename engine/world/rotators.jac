@@ -1,3 +1,5 @@
+"""Continuously moving brush models: Q2/Q3 func_rotating, Q3 func_bobbing and func_pendulum."""
+
 import math;
 
 edge HasRotator: World --> Rotator {}

@@ -1,3 +1,5 @@
+"""Tests of hud head."""
+
 test "the q3 status bar head only kicks for real damage" {
     heads = StatusHead();
     for step in range(30) {

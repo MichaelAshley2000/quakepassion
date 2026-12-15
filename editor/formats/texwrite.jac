@@ -1,3 +1,5 @@
+"""Pictures written as the games' own wall textures."""
+
 import struct;
 def rgba_halved(rgba: bytes, width: int, height: int) -> bytes;
 def mip_indices(rgba: bytes, width: int, height: int, palette: bytes) -> list[bytes];

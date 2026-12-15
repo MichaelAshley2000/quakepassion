@@ -1,3 +1,5 @@
+"""Prefabs drawn from Quake II's ware2, the Warehouse's back end, where the power to the key warehouses is to be restored."""
+
 glob WARE2: str = "q2:ware2";
 
 glob WARE2_FOES: FoeMix = FoeMix(

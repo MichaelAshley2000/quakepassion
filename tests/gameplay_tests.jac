@@ -1,3 +1,5 @@
+"""Tests of gameplay."""
+
 test "damage armor depletion bypass and death share actor behavior" {
     actor = Actor(health=100, armor=10, armor_ratio=0.8);
     hit = actor spawn Damage(amount=20);

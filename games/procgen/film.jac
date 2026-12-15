@@ -1,3 +1,5 @@
+"""Films made by code: the games' cinematics stood in for by a title card that plays like a film."""
+
 import math;
 import struct;
 

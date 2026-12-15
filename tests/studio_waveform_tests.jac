@@ -1,3 +1,5 @@
+"""Tests of the studio's waveform."""
+
 def lit(picture: bytes, width: int, x: int, y: int) -> bool;
 
 test "a sound's shape is a line from its quietest to its loudest in each column" {

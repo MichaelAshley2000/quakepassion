@@ -1,3 +1,5 @@
+"""The bake's partition and visibility."""
+
 import math;
 
 obj VisReport {

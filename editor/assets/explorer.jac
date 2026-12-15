@@ -1,3 +1,5 @@
+"""Everything in the installed games' archives, as folders of files."""
+
 import os;
 def own_files(folder: str) -> list[str];
 def texture_rgba(image: Texture) -> bytes;

@@ -1,3 +1,5 @@
+"""Q2/Q3 brush records adapted to shared expanded collision hulls."""
+
 def add_model(collision: CollisionMap, bsp: Bsp, model: int, offset: Vec3, volume: bool = False);
 def add_patch_facets(collision: CollisionMap, bsp: Bsp, model: int, offset: Vec3, mask: int);
 

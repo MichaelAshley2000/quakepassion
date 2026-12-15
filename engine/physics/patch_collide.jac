@@ -1,3 +1,5 @@
+"""Quake III curved-surface collision geometry (cm_patch.c)."""
+
 import math;
 
 obj PatchPlane {

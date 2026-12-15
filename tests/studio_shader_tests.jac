@@ -1,3 +1,5 @@
+"""Tests of the studio's shader."""
+
 glob SCRIPT: str = "// Two shaders.\n"
     "textures/keep/water\n"
     "{\n"

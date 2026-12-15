@@ -1,3 +1,5 @@
+"""Brushes changed and made by their faces."""
+
 def brush_bounded(sides: list[Side]) -> bool;
 def sides_dropped(sides: list[Side], gone: list[int]) -> list[Side];
 def side_flipped(sides: list[Side], index: int) -> list[Side];

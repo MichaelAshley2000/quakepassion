@@ -1,3 +1,5 @@
+"""Fine work on a terrain: which corners and cells of its grid go together, and where such a group's edge runs."""
+
 def corner_near(origin: Vec3, cols: int, rows: int, cell: float, x: float, y: float) -> list[int];
 def cell_at(origin: Vec3, cols: int, rows: int, cell: float, x: float, y: float) -> list[int];
 def kin_corners(

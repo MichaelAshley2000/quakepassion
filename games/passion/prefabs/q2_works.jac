@@ -1,3 +1,5 @@
+"""Works many Quake II stretches share: decks over floors, sparking panels, charges, stashes and squads."""
+
 import math;
 def deck(build: Raising, x0: int, y0: int, x1: int, y1: int, z: int);
 def keep_box(build: Raising, space: Space, x0: int, y0: int, x1: int, y1: int, z: int);

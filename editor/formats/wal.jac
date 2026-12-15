@@ -1,3 +1,5 @@
+"""A Quake II wall texture's own facts."""
+
 import struct;
 
 obj WalFacts {

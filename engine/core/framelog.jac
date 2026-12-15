@@ -1,3 +1,5 @@
+"""QP_FRAME_LOG=<file.csv>: one row per frame of play, what each frame spent and where, written when the game exits."""
+
 glob FRAME_COLUMNS: list[str] = [
     "at",
     "frame",

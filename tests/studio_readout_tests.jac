@@ -1,3 +1,5 @@
+"""Tests of the studio's readout."""
+
 import math;
 
 def near(a: float, b: float) -> bool;

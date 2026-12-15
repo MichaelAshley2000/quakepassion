@@ -1,3 +1,5 @@
+"""Which sounds reach the player."""
+
 import struct;
 def row_level(world: World, game: str, visibility: bytes, areas: list[int]) -> Level;
 def q2_vis(pvs: list[int], phs: list[int]) -> bytes;

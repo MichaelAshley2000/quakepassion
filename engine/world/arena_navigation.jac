@@ -1,3 +1,5 @@
+"""Arena bots' contacts with items and teleporters and jump pads, and the level's bot navigation set up at load."""
+
 import math;
 
 def contact_bounds(start: Vec3, finish: Vec3, bounds: AABB) -> bool;

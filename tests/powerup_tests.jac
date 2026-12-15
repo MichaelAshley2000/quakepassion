@@ -1,3 +1,5 @@
+"""Tests of powerup."""
+
 def collect(player: Player, game: str, fields: dict[str, str]) -> PickupTick;
 
 test "Q1 artifacts grant thirty seconds with original cues and no stacking" {

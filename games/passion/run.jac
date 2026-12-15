@@ -1,3 +1,5 @@
+"""A Passion run: one seed, its levels played one after another."""
+
 glob PLAY_BUDGET: float = 0.0,
      WAIT_BUDGET: float = 0.03;
 

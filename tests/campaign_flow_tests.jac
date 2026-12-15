@@ -1,3 +1,5 @@
+"""Campaign level flow: activation chains, exits, elevators, monster teleporters and removable walls."""
+
 def flow_box(center: Vec3 = Vec3()) -> CollisionMap;
 
 def signal_of(world: World, index: int) -> Signal;

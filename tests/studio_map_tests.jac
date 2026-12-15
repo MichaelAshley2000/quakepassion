@@ -1,3 +1,5 @@
+"""A 64 cube at the origin as Quake's own editor wrote brushes."""
+
 glob CLASSIC_MAP: str = "// a room\n{\n\"classname\" \"worldspawn\"\n\"wad\" \"gfx/base.wad\"\n{\n"
     + "( 0 0 0 ) ( 0 64 0 ) ( 0 0 64 ) tech04_1 0 0 0 1 1\n"
     + "( 64 0 0 ) ( 64 0 64 ) ( 64 64 0 ) tech04_1 16 8 90 2 0.5\n"

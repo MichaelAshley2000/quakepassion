@@ -1,3 +1,5 @@
+"""Q3 portals and mirrors."""
+
 import math;
 
 glob BYTE_DIRECTIONS: list[Vec3] = [

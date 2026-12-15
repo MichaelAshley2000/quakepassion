@@ -1,3 +1,5 @@
+"""Materials from the games' own archives."""
+
 import os;
 
 obj ArchiveMaterials(Materials) {

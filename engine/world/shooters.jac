@@ -1,3 +1,5 @@
+"""Map traps that launch world-owned projectiles."""
+
 import math;
 
 edge HasShooter: World --> Shooter {}

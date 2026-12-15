@@ -1,3 +1,5 @@
+"""Campaign enemy definitions; behavioral special cases remain explicit work."""
+
 glob Q1_FLASH: Vec3 = Vec3(x=1.0, y=0.65, z=0.25),
      Q2_GUN_FLASH: Vec3 = Vec3(x=1.0, y=1.0, z=0.0),
      Q2_ROCKET_FLASH: Vec3 = Vec3(x=1.0, y=0.5, z=0.2),

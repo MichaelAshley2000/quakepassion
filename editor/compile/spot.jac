@@ -1,3 +1,5 @@
+"""Lights that shine one way."""
+
 import math;
 
 glob CONE_DEFAULT: float = 20.0,

@@ -1,3 +1,5 @@
+"""Tests of brush object."""
+
 test "toggle walls switch rendering and world collision together" {
     f = DoorFixture();
     f.setup("q2", {"classname": "func_wall", "spawnflags": "3"});

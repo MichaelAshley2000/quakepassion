@@ -1,3 +1,5 @@
+"""Pause menu and archive-backed map catalogue."""
+
 import os;
 import time;
 import from zipfile { ZipFile }

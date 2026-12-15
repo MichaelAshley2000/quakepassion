@@ -1,3 +1,5 @@
+"""QuakePassion's tools as one program, a command for each:"""
+
 import sys;
 
 obj Command {

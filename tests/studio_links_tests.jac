@@ -1,3 +1,5 @@
+"""Tests of the studio's links."""
+
 def about(a: float, b: float, slack: float = 0.01) -> bool;
 def row -> Scene;
 def facing(scene: Scene, index: int, way: Vec3) -> int;

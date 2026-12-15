@@ -1,3 +1,5 @@
+"""Campaign gates derive their collision and visibility from persistent inventory."""
+
 edge HasGate: World --> CampaignGate {}
 
 node CampaignGate {

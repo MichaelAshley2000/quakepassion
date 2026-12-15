@@ -1,3 +1,5 @@
+"""Tests of door."""
+
 test "door opens, holds near player, waits and closes without transform drift" {
     fixture = DoorFixture();
     fixture.setup();

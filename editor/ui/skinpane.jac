@@ -1,3 +1,5 @@
+"""A kept picture that takes the pointer."""
+
 node SkinPane(Picture) {
     has events: list[UiEvent] = [];
 

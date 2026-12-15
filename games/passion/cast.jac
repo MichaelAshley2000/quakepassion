@@ -1,3 +1,5 @@
+"""The cast: everything a level made from an essence holds besides its architecture, read from the essence's graph."""
+
 import math;
 
 glob TELEPORT_MATERIAL: str = "q1:e1m1/*teleport",

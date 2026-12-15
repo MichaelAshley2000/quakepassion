@@ -1,3 +1,5 @@
+"""A model's skin: where each point of a part lies on its picture, and the picture itself."""
+
 import math;
 import struct;
 def places_box(uvs: list[float], picks: list[int]) -> list[float];

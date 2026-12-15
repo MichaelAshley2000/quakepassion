@@ -1,3 +1,5 @@
+"""Tests of exit."""
+
 test "Q1 exit contacts request a map once and pause or fly suppresses transitions" {
     world = World();
     volume = CollisionMap();

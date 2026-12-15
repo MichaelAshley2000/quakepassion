@@ -1,3 +1,5 @@
+"""Prefabs drawn from Quake III's q3dm8, Brimstone Abbey."""
+
 glob Q3DM8: str = "q3:q3dm8",
      Q3DM8_LIGHT: list[str] = ["monster_zombie", "monster_wizard"],
      Q3DM8_HEAVY: list[str] = ["monster_ogre"];

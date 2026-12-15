@@ -1,3 +1,5 @@
+"""The 162 vertex normals Q1 MDL and Q2 MD2 frames index by each vertex's lightnormalindex byte (anorms.h)."""
+
 glob QUAKE_NORMAL_COMPONENTS: list[float] = [
     -0.525731, 0.000000, 0.850651, -0.442863, 0.238856, 0.864188, -0.295242, 0.000000, 0.955423,
     -0.309017, 0.500000, 0.809017, -0.162460, 0.262866, 0.951056, 0.000000, 0.000000, 1.000000,

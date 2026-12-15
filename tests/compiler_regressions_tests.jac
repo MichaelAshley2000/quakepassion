@@ -1,3 +1,5 @@
+"""Defects of the compiler and its runtime that this project met, a test each."""
+
 import os;
 import subprocess;
 import time;

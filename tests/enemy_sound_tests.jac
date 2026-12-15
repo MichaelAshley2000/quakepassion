@@ -1,3 +1,5 @@
+"""Tests of enemy sound."""
+
 test "enforcer attack cues follow both bolt events without boundary duplicates" {
     rule = enemy_rule("q1", "monster_enforcer");
     assert rule is not None;

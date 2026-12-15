@@ -1,3 +1,5 @@
+"""Prefabs drawn from e4m6, the Pain Maze."""
+
 import math;
 
 glob E4M6: str = "q1:e4m6";

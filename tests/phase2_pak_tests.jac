@@ -1,3 +1,5 @@
+"""Phase 2 tests: the PAK archive reader, exercised on synthetic archives built in memory."""
+
 import os;
 import struct;
 def build_pak(names: list[str], payloads: list[bytes]) -> bytes;

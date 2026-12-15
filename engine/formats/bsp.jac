@@ -1,3 +1,5 @@
+"""Shared map records and validated binary readers for all Quake adapters."""
+
 import math;
 import struct;
 

@@ -1,3 +1,5 @@
+"""Recipes as graphs: every generated picture is made by a graph of `Op` nodes joined by `Feeds` edges."""
+
 obj Made {
     has field: Field | None = None,
         picture: Picture | None = None;

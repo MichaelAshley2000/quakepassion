@@ -1,3 +1,5 @@
+"""Tests of console shell."""
+
 test "command lines split on semicolons and newlines outside quotes and comments" {
     assert command_tokens("bind  TAB \"+showscores\"  // scores") == ["bind", "TAB", "+showscores"];
     assert command_tokens("bind / \"impulse 10\"") == ["bind", "/", "impulse 10"];

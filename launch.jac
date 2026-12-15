@@ -1,3 +1,5 @@
+"""What the game is started as."""
+
 import os;
 import sys;
 

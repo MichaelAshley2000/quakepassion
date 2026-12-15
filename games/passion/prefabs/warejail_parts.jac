@@ -1,3 +1,5 @@
+"""Set-pieces the Quake II warehouse and prison stretches share, wired through the `Cue` / `Fires` graph."""
+
 def shutter(build: Raising, prefab: Prefab, port: Port) -> Cue;
 def inside_port(prefab: Prefab, port: Port) -> list[float];
 def outside_port(prefab: Prefab, port: Port) -> list[float];

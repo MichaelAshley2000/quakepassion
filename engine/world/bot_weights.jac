@@ -1,3 +1,5 @@
+"""What a Q3 bot's fuzzy weights read."""
+
 glob INVENTORY_ARMOR: int = 1,
      INVENTORY_GAUNTLET: int = 4,
      INVENTORY_SHOTGUN: int = 5,

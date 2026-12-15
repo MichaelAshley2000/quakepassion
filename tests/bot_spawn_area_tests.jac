@@ -1,3 +1,5 @@
+"""Q3 bots find their AAS area from where they stand."""
+
 def floor_aas -> Aas;
 
 test "an origin on the floor plane is in the grounded area" {

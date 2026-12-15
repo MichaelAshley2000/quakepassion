@@ -1,3 +1,5 @@
+"""A post in a group that copies it four times along x, held within a group that copies the whole row twice along y."""
+
 def rows -> Scene;
 
 def brush_count(items: list[MapItem]) -> int;

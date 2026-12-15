@@ -1,3 +1,5 @@
+"""Counter-based deterministic randomness with labelled, independent substreams."""
+
 glob MASK32: int = 4294967295;
 
 def mul32(a: int, b: int) -> int;

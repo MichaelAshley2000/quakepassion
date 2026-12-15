@@ -1,3 +1,5 @@
+"""Tests of the studio's wrapround."""
+
 def about(a: float, b: float, slack: float = 0.01) -> bool;
 def meet(solid: Solid, first: int, second: int) -> bool;
 

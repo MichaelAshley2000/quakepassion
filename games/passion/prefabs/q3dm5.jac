@@ -1,3 +1,5 @@
+"""Prefabs drawn from Quake III's q3dm5, The Forgotten Place."""
+
 glob Q3DM5: str = "q3:q3dm5",
      Q3DM5_LIGHT: list[str] = ["monster_zombie", "monster_knight"],
      Q3DM5_HEAVY: list[str] = ["monster_shambler"],

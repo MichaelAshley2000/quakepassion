@@ -1,3 +1,5 @@
+"""Tests of navigation budget."""
+
 def budget_floor -> CollisionMap;
 
 test "navigation queue shares a strict sample budget fairly" {

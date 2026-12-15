@@ -1,3 +1,5 @@
+"""Tests of monster tactics."""
+
 def floored_map -> CollisionMap;
 
 def tactics_monster(game: str, kind: str, pos: Vec3) -> Opponent;

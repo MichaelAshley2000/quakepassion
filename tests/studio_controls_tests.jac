@@ -1,3 +1,5 @@
+"""Run frames until the scripted steps are played, plus one to settle."""
+
 def play(stage: Stage, source: UiSource, width: int = 800, height: int = 600);
 
 def press_key(source: UiSource, name: str, ctrl: bool = False);

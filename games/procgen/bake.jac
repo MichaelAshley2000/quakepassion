@@ -1,3 +1,5 @@
+"""The bake: everything generated for a content pack, written into the archive laid over the pack."""
+
 import os;
 import time;
 

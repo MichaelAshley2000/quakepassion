@@ -1,3 +1,5 @@
+"""The level graph's tests, over a row of six with a key, a door, a secret and a soldier."""
+
 def keyed_row -> LevelGraph;
 
 test "a level graph read back from its text is the same graph" {

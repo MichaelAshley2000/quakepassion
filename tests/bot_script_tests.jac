@@ -1,3 +1,5 @@
+"""botlib's precompiler and configs: bot files as botlib reads them."""
+
 glob ITEM_FILES: dict[str, str] = {
     "inv.h": "#define INVENTORY_ARMOR 1\n#define INVENTORY_HEALTH 29\n#define INVENTORY_SCOUT 41\n",
     "fw_items.c": """

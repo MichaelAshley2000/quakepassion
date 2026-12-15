@@ -1,3 +1,5 @@
+"""The box round several brushes."""
+
 def reach(brushes: list[list[Side]]) -> list[Vec3];
 
 test "a group's fields say whether it makes something of its brushes" {

@@ -1,3 +1,5 @@
+"""Materials' pictures written as the games' own wall textures."""
+
 import os;
 
 obj TextureWriter(StudioTool) {

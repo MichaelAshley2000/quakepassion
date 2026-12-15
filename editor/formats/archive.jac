@@ -1,3 +1,5 @@
+"""Archives written: Quake's PAK and Quake III's PK3 (a zip), and the folders inside a list of file names."""
+
 import os;
 import struct;
 import from zipfile { ZipFile }

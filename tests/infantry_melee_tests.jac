@@ -1,3 +1,5 @@
+"""Tests of infantry melee."""
+
 test "infantry punch winds up and applies bounded damage and knockback" {
     rule = enemy_rule("q2", "monster_infantry");
     assert rule is not None;

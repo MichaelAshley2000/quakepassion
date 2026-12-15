@@ -1,3 +1,5 @@
+"""Prefabs drawn from Quake III's q3dm6, The Camping Grounds."""
+
 glob Q3DM6: str = "q3:q3dm6",
      Q3DM6_LIGHT: list[str] = ["monster_ogre", "monster_army"],
      Q3DM6_HEAVY: list[str] = ["monster_demon1"];

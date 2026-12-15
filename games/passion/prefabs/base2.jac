@@ -1,3 +1,5 @@
+"""Prefabs drawn from Quake II's base2, the Installation."""
+
 glob BASE2: str = "q2:base2";
 def spark_timer(build: Raising, x: float, y: float, z: float, direction: int, seconds: float);
 def blast_chain(build: Raising, cue: Cue, points: list[list[float]]);

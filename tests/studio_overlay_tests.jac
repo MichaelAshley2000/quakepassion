@@ -1,3 +1,5 @@
+"""Tests of the studio's overlay."""
+
 test "a brush is known for what it is for by its entity and its materials" {
     assert brush_kind("trigger_once", ["q1:e1m1/tech04_1"]) == "trigger"
         and brush_kind("trigger_multiple", []) == "trigger";

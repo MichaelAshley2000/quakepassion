@@ -1,3 +1,5 @@
+"""Prefabs drawn from Quake III's q3dm14, Grim Dungeons: a castle over its dungeons."""
+
 glob Q3DM14: str = "q3:q3dm14",
      Q3DM14_LIGHT: list[str] = ["monster_knight", "monster_zombie"],
      Q3DM14_HEAVY: list[str] = ["monster_hell_knight"];

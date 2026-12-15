@@ -1,3 +1,5 @@
+"""A door fixture shared by the door tests: a world, a map, its collision and a player to tick."""
+
 obj DoorFixture {
     has world: World = World(),
         bsp: Bsp = Bsp(),

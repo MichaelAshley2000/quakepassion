@@ -1,3 +1,5 @@
+"""The ways bots take between the spots they camp at and roam through, walked over the level's navigation."""
+
 def:priv is_camp_spot(item: Item) -> bool;
 
 obj CampRoutes(StudioTool) {

@@ -1,3 +1,5 @@
+"""Quake II BSP38 and WAL decoding."""
+
 import math;
 def worldspawn_fields(data: bytes) -> dict[str, str];
 

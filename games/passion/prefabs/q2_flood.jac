@@ -1,3 +1,5 @@
+"""Flooded works the Quake II stretches of the hangars, the command centre and the station share."""
+
 def shelving(
     build: Raising,
     x0: int,

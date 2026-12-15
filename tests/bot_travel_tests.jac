@@ -1,3 +1,5 @@
+"""Q3 bots route with botlib's travel flags and travel rocket jumps and movers as be_ai_move.c does."""
+
 import math;
 def strip_aas(count: int, links: list[tuple[int, int, int]], lava: list[int] = []) -> Aas;
 

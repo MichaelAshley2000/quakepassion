@@ -1,3 +1,5 @@
+"""Tests of movement profile."""
+
 import math;
 
 glob MP_TICK: float = 1.0 / 120.0;

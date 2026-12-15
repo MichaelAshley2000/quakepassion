@@ -1,3 +1,5 @@
+"""The library a project's scripts import (editor/userland/qp.jac), kept as text."""
+
 glob SCRIPT_LIBRARY_LINES: list[str] = [
     '"""What a script of a QuakePassion project may touch: the level it is run',
     'on, as a graph of its entities, and the few things it may ask of the studio.',

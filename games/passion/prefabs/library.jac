@@ -1,3 +1,5 @@
+"""The library of hand-made prefabs."""
+
 glob FAMILIES: list[list[str]] = [
     ["e1m1", "e1m2", "e1m3", "e1m4", "e1m5", "e1m6", "e1m7", "e1m8"],
     ["e2m1", "e2m2", "e2m3", "e2m4", "e2m5", "e2m6", "e2m7"],

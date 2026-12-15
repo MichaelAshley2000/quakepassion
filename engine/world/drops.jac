@@ -1,3 +1,5 @@
+"""g_combat.c TossClientItems."""
+
 import math;
 
 node ItemDrop {

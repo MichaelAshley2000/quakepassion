@@ -1,3 +1,5 @@
+"""Tests of unstick."""
+
 test "a player start embedded a unit in the floor is lifted free, as SV_CheckStuck does" {
     collision = CollisionMap();
     collision.add_box(

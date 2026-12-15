@@ -1,3 +1,5 @@
+"""The three ways a handle may run: the world's, a thing's own, or as the view sees."""
+
 import math;
 def world_axes -> list[Vec3];
 def ordered_axes(found: list[Vec3]) -> list[Vec3];

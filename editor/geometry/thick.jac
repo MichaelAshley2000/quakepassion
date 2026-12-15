@@ -1,3 +1,5 @@
+"""Lines of more than one thickness, for a renderer that draws them one pixel wide."""
+
 import math;
 
 glob WIDEST_LINE: int = 4;

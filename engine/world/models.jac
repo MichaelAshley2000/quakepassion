@@ -1,3 +1,5 @@
+"""Visual components and shared model resources attached to world entities."""
+
 import math;
 
 edge HasVisual: Entity --> Visual {}

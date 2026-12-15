@@ -1,3 +1,5 @@
+"""Weapon descriptions shared by game rules, pickups and combat simulation."""
+
 obj WeaponRule {
     has slot: int,
         key: str,

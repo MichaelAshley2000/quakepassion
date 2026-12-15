@@ -1,3 +1,5 @@
+"""Tests of the studio's playtest."""
+
 test "a level's objectives are its keys, then what opens the way, then the way out" {
     held = [
         {"classname": "worldspawn"},

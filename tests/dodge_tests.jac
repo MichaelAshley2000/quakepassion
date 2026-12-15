@@ -1,3 +1,5 @@
+"""Tests of dodge."""
+
 import math;
 
 test "Q2 infantry facing a blaster shot duck under it for a second" {

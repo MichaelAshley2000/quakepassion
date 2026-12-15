@@ -1,3 +1,5 @@
+"""Tests of brush collision."""
+
 def brush_map(game: str, contents: int) -> Bsp;
 
 test "brush hulls expand by each game's standing player dimensions" {

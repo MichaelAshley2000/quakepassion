@@ -1,3 +1,5 @@
+"""Q2 digital clocks (g_misc.c)."""
+
 node Readout {
     has message: str = "";
 }

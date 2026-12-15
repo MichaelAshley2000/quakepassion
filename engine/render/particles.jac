@@ -1,3 +1,5 @@
+"""Q1 and Q2 particles on the GPU."""
+
 import struct;
 
 import from raylib {

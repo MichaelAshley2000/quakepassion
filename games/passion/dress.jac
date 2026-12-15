@@ -1,3 +1,5 @@
+"""Dressing: the detail that makes carved space read as architecture."""
+
 import math;
 
 glob OPEN_HIGH: int = 6,

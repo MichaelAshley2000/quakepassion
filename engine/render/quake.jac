@@ -1,3 +1,5 @@
+"""The BSP world renderer: textures, lightmaps and shader stages uploaded at load, and the visible surfaces drawn."""
+
 import math;
 import struct;
 

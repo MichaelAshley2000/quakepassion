@@ -1,3 +1,5 @@
+"""Tests of infighting."""
+
 def monster(game: str, kind: str, pos: Vec3) -> Opponent;
 
 test "monsters turn on other kinds that hurt them as Q1 and Q2 decide" {

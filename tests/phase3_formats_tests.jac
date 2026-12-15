@@ -1,3 +1,5 @@
+"""Q2 WAL bounds, Q3 patch geometry, and cluster visibility regression tests."""
+
 import struct;
 
 test "WAL reads first mip and rejects a truncated payload" {

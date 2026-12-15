@@ -1,3 +1,5 @@
+"""Tests of world mesh."""
+
 import struct;
 import math;
 def spans_are(spans: list[IndexSpan], expected: list[list[int]]) -> bool;

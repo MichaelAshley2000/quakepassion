@@ -1,3 +1,5 @@
+"""Shapes the stretches of e1m2 and its neighbours share (drawn in a prefab's own cells through its `Raising`)."""
+
 def slab(build: Raising, x0: int, y0: int, x1: int, y1: int, z: int);
 def keep_box(build: Raising, space: Space, x0: int, y0: int, x1: int, y1: int, z: int);
 def arcade(

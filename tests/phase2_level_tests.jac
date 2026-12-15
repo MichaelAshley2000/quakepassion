@@ -1,3 +1,5 @@
+"""BSP graph queries and visibility must respect the world model's leaf count."""
+
 def test_area(index: int, faces: list[int]) -> BspArea;
 
 test "BSP plane traversal chooses front back and on-plane leaves" {

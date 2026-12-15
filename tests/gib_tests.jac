@@ -1,3 +1,5 @@
+"""Tests of gib."""
+
 def monster(game: str, kind: str) -> Opponent;
 
 def link_models(enemy: Opponent);

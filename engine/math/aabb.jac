@@ -1,3 +1,5 @@
+"""Axis-aligned bounding box. Method bodies live in impl/aabb.impl.jac."""
+
 obj AABB {
     has mins: Vec3,
         maxs: Vec3;

@@ -1,3 +1,5 @@
+"""Quake II's 2D screens: the help computer, the inventory list and the status bar's damage flashes."""
+
 test "layout programs keep quoted strings whole" {
     tokens = layout_tokens(
         "xv 32 yv 8 picn help xv 0 yv 24 cstring2 \"Outer Base\" string2 \"a\nb\""

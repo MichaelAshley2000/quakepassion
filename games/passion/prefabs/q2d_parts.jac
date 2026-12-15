@@ -1,3 +1,5 @@
+"""Shapes that break a hall into the rooms the Quake II cities, boss levels, cooling and waste levels have."""
+
 def wall_x(
     build: Raising,
     space: Space,

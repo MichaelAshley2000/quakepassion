@@ -1,3 +1,5 @@
+"""Tests of the studio's class."""
+
 test "every line of the table reads as a class" {
     known = classes();
     assert len(known) == len(CLASS_TABLE) and len(known) > 100;

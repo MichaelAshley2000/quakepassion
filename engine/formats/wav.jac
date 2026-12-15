@@ -1,3 +1,5 @@
+"""Microsoft PCM .wav files: the fmt chunk and where the samples lie, as Quake III's music reader finds them."""
+
 import struct;
 
 obj WavPcm {

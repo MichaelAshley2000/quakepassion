@@ -1,3 +1,5 @@
+"""A model's mesh as the model editor works on it."""
+
 import math;
 
 obj Mesh {

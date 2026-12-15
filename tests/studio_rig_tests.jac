@@ -1,3 +1,5 @@
+"""Tests of the studio's rig."""
+
 def near(a: Vec3, b: Vec3, slack: float = 0.001) -> bool;
 def column -> Mesh;
 def arm -> ModelDoc;

@@ -1,3 +1,5 @@
+"""Authored damage volumes, activation, and game-specific contact intervals."""
+
 edge HasHazard: World --> Hazard {}
 
 node Hazard {

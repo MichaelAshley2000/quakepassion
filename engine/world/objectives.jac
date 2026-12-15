@@ -1,3 +1,5 @@
+"""What a player has to make happen to get by a mover."""
+
 node Objective {
     has kind: str,
         point: Vec3,

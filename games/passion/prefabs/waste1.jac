@@ -1,3 +1,5 @@
+"""Prefabs drawn from Quake II's waste1, the Toxic Waste Dump."""
+
 glob WASTE1: str = "q2:waste1";
 
 glob WASTE1_FOES: FoeMix = FoeMix(

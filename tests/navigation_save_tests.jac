@@ -1,3 +1,5 @@
+"""Tests of navigation save."""
+
 test "restore preserves arena armor and cancels obsolete navigation jobs" {
     world = World();
     level = Level();

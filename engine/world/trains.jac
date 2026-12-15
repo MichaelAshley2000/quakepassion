@@ -1,3 +1,5 @@
+"""Authored path graphs and translating train movers shared by the Quake games."""
+
 node TrackPoint {
     has entity: int,
         name: str,

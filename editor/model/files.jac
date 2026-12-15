@@ -1,3 +1,5 @@
+"""Models between the editing graph and the forms they are kept in."""
+
 import math;
 import struct;
 def turned_about(corners: list[int]) -> list[int];

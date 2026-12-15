@@ -1,3 +1,5 @@
+"""Versioned text snapshots, restored only into a newly loaded world."""
+
 import math;
 import os;
 

@@ -1,3 +1,5 @@
+"""Prefabs drawn from Quake II's base3, the Comm Center."""
+
 glob BASE3: str = "q2:base3";
 def base3_foe(dice: Stream, danger: float, heavy: bool = False) -> str;
 def laser_fence(

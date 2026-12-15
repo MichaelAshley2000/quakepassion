@@ -1,3 +1,5 @@
+"""The live tier: a document's brushes as a level, at once."""
+
 obj Materials {
     def texture(name: str) -> Texture abst;
     def archives -> AssetCatalog | None;

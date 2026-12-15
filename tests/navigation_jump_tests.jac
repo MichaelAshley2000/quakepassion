@@ -1,3 +1,5 @@
+"""Tests of navigation jump."""
+
 def jump_gap -> CollisionMap;
 
 test "arena flight validation crosses a supported gap incrementally" {

@@ -1,3 +1,5 @@
+"""Tests of the studio's patchskin."""
+
 def about(a: float, b: float, slack: float = 0.01) -> bool;
 
 test "a material is laid on a plane so that three points have three places on it" {

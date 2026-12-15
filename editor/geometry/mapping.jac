@@ -1,3 +1,5 @@
+"""How materials lie on faces, changed: slid, scaled, turned, fitted to a face, laid flat on it."""
+
 import math;
 def side_like(side: Side, material: str | None = None, mapping: Mapping | None = None) -> Side;
 def mapping_slid(mapping: Mapping, s: float, t: float) -> Mapping;

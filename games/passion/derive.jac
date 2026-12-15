@@ -1,3 +1,5 @@
+"""Derived prefabs: the stretches of the original levels raised again from their blueprints (`blueprint.jac`), as they are."""
+
 import math;
 
 glob DERIVED_DROPPED: list[str] = [

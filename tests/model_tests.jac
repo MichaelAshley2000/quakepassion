@@ -1,3 +1,5 @@
+"""Tests of model."""
+
 import struct;
 def md2_fixture -> bytes;
 

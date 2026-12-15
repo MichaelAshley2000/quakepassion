@@ -1,3 +1,5 @@
+"""Tests of arena navigation."""
+
 test "arena bots pick up items they touch with the shared pickup rules" {
     world = World();
     bot = Opponent(arena=True, health=20, max_health=100, pos=Vec3(x=100.0, z=22.0));

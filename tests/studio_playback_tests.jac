@@ -1,3 +1,5 @@
+"""Tests of the studio's playback."""
+
 def near(a: Vec3, b: Vec3, slack: float = 0.001) -> bool;
 
 test "frames play on through a range, round again or to its end" {

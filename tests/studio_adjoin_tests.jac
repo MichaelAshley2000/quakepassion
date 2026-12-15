@@ -1,3 +1,5 @@
+"""A level rectangle at a height: its corners in order."""
+
 def tile(x0: float, y0: float, x1: float, y1: float, z: float = 0.0) -> list[Vec3];
 
 test "outlines in one plane adjoin along an edge or over one another, not at a corner" {

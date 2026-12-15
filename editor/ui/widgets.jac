@@ -1,3 +1,5 @@
+"""The studio's controls: rows and columns, and the labels, buttons, fields, lists, menus and splitters in them."""
+
 node Box(Widget) {
     has across: bool = False,
         pad: int = 0,

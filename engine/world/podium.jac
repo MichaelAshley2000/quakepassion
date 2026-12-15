@@ -1,3 +1,5 @@
+"""Q3 single-player podium (g_arenas.c)."""
+
 import math;
 
 glob PODIUM_OFFSETS: list[Vec3] = [

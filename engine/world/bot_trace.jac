@@ -1,3 +1,5 @@
+"""The player bot's trace: what it decided and why, as JSON lines, for reading a run back."""
+
 def trace_text(value: str) -> str;
 def trace_number(value: float, places: int = 1) -> str;
 def trace_point(point: Vec3) -> str;

@@ -1,3 +1,5 @@
+"""Changes of the world made about ways that are not the world's own axes."""
+
 import math;
 def linear_about(way: Vec3, degrees: float) -> Linear;
 def linear_along(ways: list[Vec3], factors: Vec3) -> Linear;

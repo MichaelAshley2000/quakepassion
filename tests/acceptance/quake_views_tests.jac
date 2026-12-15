@@ -1,3 +1,5 @@
+"""Graphical checks of the built game against the installed games' maps, a test a game:"""
+
 import os;
 import subprocess;
 import from pathlib { Path }

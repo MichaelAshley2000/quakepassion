@@ -1,3 +1,5 @@
+"""The foes and supplies the hand-made prefabs cast, by game: what each original's stretches fill their rooms with."""
+
 def q1_foe(dice: Stream, weights: dict[str, float]) -> str;
 def q1_palette(light: list[str], heavy: list[str], danger: float) -> dict[str, float];
 

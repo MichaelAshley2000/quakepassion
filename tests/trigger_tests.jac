@@ -1,3 +1,5 @@
+"""Tests of trigger."""
+
 test "exact trigger brushes reject empty corners and catch swept contacts" {
     for game in ["q2", "q3"] {
         fixture = trigger_fixture(game);

@@ -1,3 +1,5 @@
+"""Original campaign/arena pickups adapted to shared engine item behavior."""
+
 import math;
 
 def health_sound(size: str) -> str;

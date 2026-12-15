@@ -1,3 +1,5 @@
+"""Idle entities stay cheap: what is settled or out of reach skips its collision work."""
+
 def:priv floor_map -> CollisionMap;
 
 def:priv run_ticks(

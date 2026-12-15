@@ -1,3 +1,5 @@
+"""A project: a folder of one's own with a manifest at its top, and its scenes, prefabs, textures and add-ons."""
+
 obj Project {
     has name: str = "",
         game: str = "passion",

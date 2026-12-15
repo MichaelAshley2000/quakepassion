@@ -1,3 +1,5 @@
+"""Tests of model gpu."""
+
 import struct;
 
 def texel_at(texels: bytes, index: int) -> list[float];

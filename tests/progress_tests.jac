@@ -1,3 +1,5 @@
+"""Tests of progress."""
+
 test "authored secrets and goals count once and emit their targets" {
     for game in ["q1", "q2"] {
         f = DoorFixture();

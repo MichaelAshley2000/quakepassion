@@ -1,3 +1,5 @@
+"""Generated palettes: the 256 colours Quake and Quake II draw everything in."""
+
 import math;
 
 obj Family {

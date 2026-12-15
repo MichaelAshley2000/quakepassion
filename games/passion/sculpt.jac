@@ -1,3 +1,5 @@
+"""The sculptor: a level of brushes made round an essence's places."""
+
 import math;
 
 glob SCULPT_HALF: float = 16.0,

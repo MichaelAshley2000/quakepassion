@@ -1,3 +1,5 @@
+"""Buried faces: what of each brush side the world's other brushes cover."""
+
 import math;
 
 glob CULL_EPSILON: float = 0.01,

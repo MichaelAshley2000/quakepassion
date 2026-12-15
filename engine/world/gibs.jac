@@ -1,3 +1,5 @@
+"""Overkill deaths."""
+
 import math;
 
 obj GibRule {

@@ -1,3 +1,5 @@
+"""Shared vertex animation records. Game formats adapt to this render boundary."""
+
 import math;
 
 obj AnimationGroup {

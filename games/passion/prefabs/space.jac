@@ -1,3 +1,5 @@
+"""Prefabs drawn from Quake II's space, the Comm Satellite."""
+
 glob SPACE: str = "q2:space";
 
 glob SPACE_FOES: FoeMix = FoeMix(

@@ -1,3 +1,5 @@
+"""Timed powerups and lasting actor effects, attached to actors as graph nodes."""
+
 edge Empowered: Actor --> Powerup {}
 
 node Powerup {

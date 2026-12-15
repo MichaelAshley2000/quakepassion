@@ -1,3 +1,5 @@
+"""Each game's controls as data."""
+
 glob GAME_CONTROL_ACTIONS: dict[str, list[tuple[str, str]]] = {
     "q1": [
         ("+attack", "attack"),

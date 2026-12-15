@@ -1,3 +1,5 @@
+"""Campaign map frame and per-system timing on original assets."""
+
 import os;
 
 import from raylib { GetTime }

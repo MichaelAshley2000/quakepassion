@@ -1,3 +1,5 @@
+"""The breadcrumb trail: where a player goes next, read off the level's graph."""
+
 glob GUIDE_LOOK_EVERY: float = 0.25,
      GUIDE_SEARCH: int = 800,
      GUIDE_SEARCH_ASKED: int = 4,

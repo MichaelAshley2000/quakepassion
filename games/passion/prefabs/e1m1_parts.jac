@@ -1,3 +1,5 @@
+"""Shapes the reworked first five originals' stretches share: decks, stashes behind walls, turning stairs."""
+
 def deck(build: Raising, x0: int, y0: int, x1: int, y1: int, z: int);
 def stash(
     build: Raising,

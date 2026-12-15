@@ -1,3 +1,5 @@
+"""Tests of telefrag."""
+
 test "teleporting onto a monster telefrags it and counts the kill" {
     world = World();
     collision = CollisionMap();

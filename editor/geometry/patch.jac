@@ -1,3 +1,5 @@
+"""Curved patches: a grid of control points and the surface they bend."""
+
 import math;
 def points_text(points: list[Vec3]) -> str;
 def points_from(text: str, count: int) -> list[Vec3] | None;

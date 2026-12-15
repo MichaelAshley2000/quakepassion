@@ -1,3 +1,5 @@
+"""Tests of cinematic."""
+
 import os;
 import struct;
 import zlib;

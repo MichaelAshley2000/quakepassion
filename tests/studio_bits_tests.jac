@@ -1,3 +1,5 @@
+"""Tests of the studio's bits."""
+
 test "the bits of a side's contents and flags have each game's own names" {
     assert bit_of("q2", "contents", "window") == 1 and bit_of("q3", "contents", "window") == -1;
     assert bit_of("q2", "flags", "light") == 0 and bit_of("q3", "flags", "nodamage") == 0;

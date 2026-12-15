@@ -1,3 +1,5 @@
+"""The model editor's marks and handles, with nothing drawn."""
+
 glob MARK_STYLES: list[str] = ["cross", "box", "diamond"];
 def mark_lines(at: Vec3, reach: float, style: str = "cross") -> list[list[Vec3]];
 def picks_middle(points: list[Vec3], picks: list[int]) -> Vec3;

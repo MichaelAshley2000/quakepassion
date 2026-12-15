@@ -1,3 +1,5 @@
+"""A change of the world that keeps straight lines straight and one point where it is."""
+
 import math;
 
 def:priv settled(value: float) -> float;

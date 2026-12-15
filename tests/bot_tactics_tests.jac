@@ -1,3 +1,5 @@
+"""Tests of bot tactics."""
+
 import math;
 
 glob SAMPLE: str = '''
