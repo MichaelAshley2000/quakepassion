@@ -1,3 +1,5 @@
+"""How long the bots' part of a frame takes."""
+
 import os;
 import time;
 

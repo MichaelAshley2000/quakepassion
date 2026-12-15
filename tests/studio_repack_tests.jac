@@ -1,3 +1,5 @@
+"""Tests of the studio's repack."""
+
 import os;
 import struct;
 import tempfile;

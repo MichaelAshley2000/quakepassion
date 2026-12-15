@@ -1,3 +1,5 @@
+"""The BSP world as GPU-resident geometry, drawn the way ironwail, vkQuake and ioq3's opengl2 renderer draw it."""
+
 import math;
 import struct;
 

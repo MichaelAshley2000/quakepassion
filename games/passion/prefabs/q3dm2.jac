@@ -1,3 +1,5 @@
+"""Prefabs drawn from Quake III's q3dm2, House of Pain."""
+
 glob Q3DM2: str = "q3:q3dm2",
      Q3DM2_LIGHT: list[str] = ["monster_knight", "monster_zombie"],
      Q3DM2_HEAVY: list[str] = ["monster_hell_knight"],

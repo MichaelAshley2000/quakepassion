@@ -1,3 +1,5 @@
+"""Shared swept-contact traversal, with map-defined destinations and launches."""
+
 import math;
 
 edge HasTraversal: World --> Traversal {}

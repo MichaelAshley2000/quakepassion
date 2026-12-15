@@ -1,3 +1,5 @@
+"""Sprites: the flat pictures the games draw facing the eye, a picture for each frame of their animation."""
+
 import math;
 import struct;
 def sprite_picture(name: str, w: int, h: int, phase: float) -> Picture;

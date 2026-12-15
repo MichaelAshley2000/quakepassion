@@ -1,3 +1,5 @@
+"""Per-frame monster locomotion."""
+
 import math;
 
 glob GAITED: dict[str, list[str]] = {

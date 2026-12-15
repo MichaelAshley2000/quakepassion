@@ -1,3 +1,5 @@
+"""Q3 patch meshes for drawing."""
+
 import math;
 import struct;
 def quarter_pipe(radius: float) -> list[Vertex];

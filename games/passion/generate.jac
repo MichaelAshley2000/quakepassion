@@ -1,3 +1,5 @@
+"""Generate a Passion level: an essence picked, and a level made for it."""
+
 import os;
 import time;
 

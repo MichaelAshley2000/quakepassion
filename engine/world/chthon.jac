@@ -1,3 +1,5 @@
+"""Q1's authored electrode encounter (boss.qc), driven by target and mover graphs."""
+
 import math;
 
 edge HasLightning: World --> LightningEvent {}

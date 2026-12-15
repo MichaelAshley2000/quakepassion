@@ -1,3 +1,5 @@
+"""Proving a level graph: that the level can be finished, whatever geometry carries the graph."""
+
 obj Proof {
     has finishes: bool = False,
         states: int = 0,

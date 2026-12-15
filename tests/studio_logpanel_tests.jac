@@ -1,3 +1,5 @@
+"""Tests of the studio's logpanel."""
+
 test "a log panel shows the newest lines, and older ones when scrolled back" {
     said = ["line " + str(number) for number in range(1, 11)];
     assert log_window(said, 4) == ["line 7", "line 8", "line 9", "line 10"];

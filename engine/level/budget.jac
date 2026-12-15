@@ -1,3 +1,5 @@
+"""The budget: health, armour and ammunition along the route a proof found."""
+
 obj Arm {
     has ammo: str = "",
         per: float = 0.0,

@@ -1,3 +1,5 @@
+"""A model being edited, as a graph."""
+
 import math;
 
 edge HasPart: ModelDoc --> Part {

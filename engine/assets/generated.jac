@@ -1,3 +1,5 @@
+"""Generated assets: textures, sounds, models and music made by code instead of read from a game's archives."""
+
 import os;
 
 obj GeneratedState {

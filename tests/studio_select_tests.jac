@@ -1,3 +1,5 @@
+"""A floor, a cube from the origin to (64, 64, 64), a player start and a light."""
+
 def room -> Scene;
 
 test "a selection is kept as a set and picked again" {

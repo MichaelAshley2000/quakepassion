@@ -1,3 +1,5 @@
+"""Models put together as the game puts them together, to be looked at as one."""
+
 def standing -> Placement;
 def placed_points(model: AnimatedModel, frame: int, place: Placement) -> list[list[Vec3]];
 def clip_frames(clip: AnimationClip) -> list[int];

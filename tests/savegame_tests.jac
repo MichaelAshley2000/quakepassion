@@ -1,3 +1,5 @@
+"""Tests of savegame."""
+
 test "snapshots round trip player inventory and opponent state" {
     world = World();
     level = Level();

@@ -1,3 +1,5 @@
+"""Prefabs drawn from Quake II's mintro, the Mine Entrance."""
+
 glob MINTRO: str = "q2:mintro";
 def mintro_foe(dice: Stream, danger: float, heavy: bool = False, flying: bool = False) -> str;
 

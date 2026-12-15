@@ -1,3 +1,5 @@
+"""Handles that lie on a face and say how its material lies there."""
+
 import math;
 def:priv plane_frame(normal: Vec3) -> list[Vec3];
 def:priv turned_in(vector: Vec3, normal: Vec3, angle: float) -> Vec3;

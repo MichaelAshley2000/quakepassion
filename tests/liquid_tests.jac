@@ -1,3 +1,5 @@
+"""Tests of liquid."""
+
 def pool -> Level;
 
 test "point contents distinguish dry feet waist and submerged eyes" {

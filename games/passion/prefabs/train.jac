@@ -1,3 +1,5 @@
+"""Prefabs drawn from Quake II's train, the Lost Station."""
+
 glob TRAIN: str = "q2:train";
 def blaster(build: Raising, x: float, y: float, z: float, direction: int, cue: Cue);
 

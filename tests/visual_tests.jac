@@ -1,3 +1,5 @@
+"""Tests of visual."""
+
 test "world model gathering follows spatial actors and shared resource edges" {
     world = World();
     first = Area(name="first", bounds=AABB(mins=Vec3(), maxs=Vec3(x=10.0)));

@@ -1,3 +1,5 @@
+"""Makers: groups of brushes built as something made from them: a shell of walls, the walls alone, or an arch."""
+
 obj Makers(StudioTool) {
     def commands -> list[tuple[str, str, str]];
 

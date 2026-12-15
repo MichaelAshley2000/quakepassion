@@ -1,3 +1,5 @@
+"""Q3 player bodies animated the way the original client animates them."""
+
 import math;
 
 glob ANIM_BOTH_DEATH1: int = 0,

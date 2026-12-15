@@ -1,3 +1,5 @@
+"""Shared item contacts, inventory effects and arena respawn behavior."""
+
 obj PickupRule {
     has kind: str,
         amount: int,

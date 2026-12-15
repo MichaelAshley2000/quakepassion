@@ -1,3 +1,5 @@
+"""Shared weapon simulation and graph-driven opponents."""
+
 import math;
 
 edge HasOpponent: World --> Opponent {}

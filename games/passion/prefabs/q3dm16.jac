@@ -1,3 +1,5 @@
+"""Prefabs drawn from Quake III's q3dm16, The Bouncy Map."""
+
 glob Q3DM16: str = "q3:q3dm16",
      Q3DM16_LIGHT: list[str] = ["monster_army", "monster_wizard"],
      Q3DM16_HEAVY: list[str] = ["monster_ogre"];

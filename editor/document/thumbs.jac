@@ -1,3 +1,5 @@
+"""Small pictures of brushes for a list."""
+
 def sketch_edges(brushes: list[list[Side]]) -> list[tuple[Vec3, Vec3]];
 def seen_from_corner(point: Vec3) -> tuple[float, float];
 def line_texels(x0: int, y0: int, x1: int, y1: int) -> list[tuple[int, int]];

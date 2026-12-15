@@ -1,3 +1,5 @@
+"""Bounded, transient combat feedback; never consumes gameplay random numbers."""
+
 import math;
 
 edge HasTrail: World --> ShotTrail {}

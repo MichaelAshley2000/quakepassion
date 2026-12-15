@@ -1,3 +1,5 @@
+"""Monster movement as the originals' monsters move (Q1 sv_move.c, Q2 m_move.c)."""
+
 import math;
 
 glob STEPSIZE: float = 18.0;

@@ -1,3 +1,5 @@
+"""Q2 gun turrets (g_turret.c)."""
+
 import math;
 
 node TurretBase {

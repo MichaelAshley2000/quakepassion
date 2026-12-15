@@ -1,3 +1,5 @@
+"""Archive-backed gameplay sound palette with explicit native audio ownership."""
+
 import from raylib {
     AudioStream,
     CloseAudioDevice,

@@ -1,3 +1,5 @@
+"""A group of one box, by its name."""
+
 def group(scene: Scene, name: str, at: float) -> Item;
 def village -> tuple[Scene, dict[str, Item]];
 

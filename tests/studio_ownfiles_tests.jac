@@ -1,3 +1,5 @@
+"""Tests of the studio's ownfiles."""
+
 import os;
 import tempfile;
 

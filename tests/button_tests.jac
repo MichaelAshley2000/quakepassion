@@ -1,3 +1,5 @@
+"""Tests of button."""
+
 test "buttons require contact and emit once at the pressed endpoint" {
     for game in ["q1", "q2", "q3"] {
         fixture = DoorFixture();

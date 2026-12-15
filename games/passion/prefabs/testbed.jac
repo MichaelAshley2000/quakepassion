@@ -1,3 +1,5 @@
+"""Plain rooms to try one stretch of the library alone in (QP_PREFAB_SOLO)."""
+
 glob TESTBED: str = "testbed";
 
 node TestStart(Prefab) {

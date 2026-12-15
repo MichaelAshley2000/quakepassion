@@ -1,3 +1,5 @@
+"""What a script of a QuakePassion project may touch."""
+
 import json;
 
 glob ASKED: list[str] = [];

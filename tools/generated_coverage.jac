@@ -1,3 +1,5 @@
+"""What the generator covers of a game, and what it leaves to the game's own data."""
+
 import os;
 import sys;
 

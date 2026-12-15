@@ -1,3 +1,5 @@
+"""Tests of the studio's lightjob."""
+
 def lit_yard -> Scene;
 
 test "a level lit a few faces at a time comes out as one lit at once" {

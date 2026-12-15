@@ -1,3 +1,5 @@
+"""Missile and gib trails, laid every frame from where each was to where it is now, as the clients lay them."""
+
 node TrailEmitter {
     has last: Vec3 = Vec3(),
         count: int = 1024,

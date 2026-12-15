@@ -1,3 +1,5 @@
+"""Q3 light flares: the world's flare nodes, the view's walk over them and the lens the walk sees them through."""
+
 obj PlainLens(FlareLens) {
     has eye: Vec3 = Vec3(),
         scene: float = 100000.0;

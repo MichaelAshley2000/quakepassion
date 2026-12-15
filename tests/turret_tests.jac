@@ -1,3 +1,5 @@
+"""Tests of turret."""
+
 import math;
 
 test "a manned Q2 turret swings toward the player and fires after its reaction time" {

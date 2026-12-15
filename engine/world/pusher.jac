@@ -1,3 +1,5 @@
+"""Brush movers pushing what they carry or run into: Q1 SV_PushMove, Q2 SV_Push and Q3 G_MoverPush."""
+
 import math;
 
 obj HullStep {

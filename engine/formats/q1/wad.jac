@@ -1,3 +1,5 @@
+"""Quake's gfx.wad (WAD2): the 2D art for the status bar, inventory bar and console characters."""
+
 obj WadLump {
     has name: str,
         offset: int,

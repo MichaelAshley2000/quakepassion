@@ -1,3 +1,5 @@
+"""Tests of the studio's project."""
+
 test "a manifest's words keep what is quoted together" {
     assert manifest_words("name \"The keep\"") == ["name", "The keep"];
     assert manifest_words("  recipe fine \"ed_build full; ed_bake 128\"  ") == [

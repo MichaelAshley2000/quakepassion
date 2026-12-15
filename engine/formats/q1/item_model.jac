@@ -1,3 +1,5 @@
+"""Adapt standalone Q1 brush pickup models to the common model renderer."""
+
 import math;
 
 glob ITEM_BAKE_LIMIT: int = 256,

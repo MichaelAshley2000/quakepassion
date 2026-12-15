@@ -1,3 +1,5 @@
+"""Prefabs drawn from Quake III's q3dm9, Hero's Keep: a gothic keep over an abyss."""
+
 glob Q3DM9: str = "q3:q3dm9",
      Q3DM9_LIGHT: list[str] = ["monster_knight", "monster_ogre"],
      Q3DM9_HEAVY: list[str] = ["monster_hell_knight"];

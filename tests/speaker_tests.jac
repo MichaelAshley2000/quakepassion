@@ -1,3 +1,5 @@
+"""Tests of speaker."""
+
 test "authored speaker flags paths and toggle state survive saves" {
     for game in ["q2", "q3"] {
         world = World();

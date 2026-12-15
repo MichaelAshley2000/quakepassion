@@ -1,3 +1,5 @@
+"""Tests of the studio's thumbs."""
+
 test "a line of texels runs from one end to the other without a gap" {
     assert line_texels(0, 0, 3, 0) == [(0, 0), (1, 0), (2, 0), (3, 0)];
     assert line_texels(2, 5, 2, 3) == [(2, 5), (2, 4), (2, 3)];

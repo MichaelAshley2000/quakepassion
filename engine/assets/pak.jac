@@ -1,3 +1,5 @@
+"""Quake PAK archive reader — the front door for every original game asset."""
+
 import struct;
 
 glob HEADER_SIZE: int = 12,

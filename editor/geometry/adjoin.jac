@@ -1,3 +1,5 @@
+"""Faces that meet: flat outlines in one plane that share an edge or overlap, and the faces a pick spreads over."""
+
 def:priv shared_run(a0: Vec3, a1: Vec3, b0: Vec3, b1: Vec3, slack: float) -> float;
 def:priv inside_outline(point: Vec3, outline: list[Vec3], slack: float) -> bool;
 def outlines_adjoin(first: list[Vec3], second: list[Vec3], slack: float = 0.05) -> bool;

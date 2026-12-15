@@ -1,3 +1,5 @@
+"""Authored sound emitters with shared activation and persistent loop state."""
+
 edge HasSpeaker: World --> Speaker {}
 
 node Speaker {

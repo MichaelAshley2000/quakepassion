@@ -1,3 +1,5 @@
+"""Terrain: a grid of heights built as brushes."""
+
 import math;
 def heights_text(heights: list[float]) -> str;
 def heights_from(text: str, cols: int, rows: int) -> list[float] | None;

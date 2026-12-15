@@ -1,3 +1,5 @@
+"""What becomes of the player's own body once its health is gone."""
+
 obj BodyForm {
     has top_drop: float = 0.0,
         eye_height: float = 22.0,

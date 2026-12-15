@@ -1,3 +1,5 @@
+"""botlib's script reader and precompiler (l_script.c, l_precomp.c), which every bot file goes through."""
+
 glob TT_STRING: int = 1,
      TT_LITERAL: int = 2,
      TT_NUMBER: int = 3,

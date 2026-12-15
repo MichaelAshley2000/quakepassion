@@ -1,3 +1,5 @@
+"""Prefabs drawn from Quake II's ware1, the Warehouse (the Receiving Center)."""
+
 glob WARE1: str = "q2:ware1";
 
 glob WARE1_FOES: FoeMix = FoeMix(

@@ -1,3 +1,5 @@
+"""Shapes the later Quake III arenas' stretches share (q3dm17 to q3dm19 and the tourney arenas)."""
+
 import math;
 def deck(build: Raising, x0: int, y0: int, x1: int, y1: int, z: int, thick: int = 2);
 def keep_box(build: Raising, space: Space, x0: int, y0: int, x1: int, y1: int, z: int);

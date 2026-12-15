@@ -1,3 +1,5 @@
+"""A row of eight areas 64 units apart, walkable both ways, with a one-way jump from the first to the fifth."""
+
 def row_aas -> Aas;
 
 test "a travel table built a budget at a time matches one built at once" {

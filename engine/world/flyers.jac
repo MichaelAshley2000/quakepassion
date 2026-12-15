@@ -1,3 +1,5 @@
+"""Q2 fly-bys (g_misc.c): misc_viper and misc_strogg_ship, hidden until used, then flying their path."""
+
 node Flyer(Entity) {
     has model: str,
         speed: float = 300.0,

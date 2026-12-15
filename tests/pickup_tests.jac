@@ -1,3 +1,5 @@
+"""Tests of pickup."""
+
 test "health pickup stays at full health and hides only after accepted healing" {
     world = World();
     item = Pickup(rule=PickupRule(kind="health", amount=25, capacity=100, model=""));

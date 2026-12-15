@@ -1,3 +1,5 @@
+"""Each game's loading screen."""
+
 test "SCR_DrawLoading centres Quake's plaque above the status bar and Quake II's in the screen" {
     assert loading_plaque_place("q1", 144, 24, 320, 200, 1.0) == (88.0, 64.0);
     assert loading_plaque_place("q1", 144, 24, 1280, 720, 3.0) == (424.0, 252.0);

@@ -1,3 +1,5 @@
+"""A made level's sky: which kit's it is, and that every kit has a real one."""
+
 test "a level shows the sky of the kit over most of its open floor" {
     jail = level_district("q2:jail1");
     base = level_district("q2:base1");

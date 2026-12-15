@@ -1,3 +1,5 @@
+"""Tests of hazard."""
+
 test "authored hurt volumes catch crossings and obey cooldown" {
     for game in ["q2", "q3"] {
         f = trigger_fixture(game);

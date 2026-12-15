@@ -1,3 +1,5 @@
+"""Tests of the studio's district."""
+
 import os;
 import tempfile;
 

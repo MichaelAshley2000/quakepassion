@@ -1,3 +1,5 @@
+"""Quake II's 2D screens as the game wrote them."""
+
 def help_skill(skill: int) -> str;
 def layout_text(text: str) -> str;
 def help_tallies(

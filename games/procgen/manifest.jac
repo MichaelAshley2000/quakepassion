@@ -1,3 +1,5 @@
+"""The manifest: every asset a game asks for, as a graph."""
+
 import os;
 import struct;
 

@@ -1,3 +1,5 @@
+"""Generated pictures and sounds written as the games' own files."""
+
 import struct;
 def halved(picture: Picture, glow: list[float]) -> tuple[Picture, list[float]];
 def mip_levels(paint: Paint, palette: Palette, glows: bool) -> list[bytes];

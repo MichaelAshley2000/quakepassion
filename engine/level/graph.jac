@@ -1,3 +1,5 @@
+"""The level graph: one graph of what a level lets a player do, which bots route by and Passion generates from."""
+
 import os;
 
 glob GRAPH_VERSION: int = 3;

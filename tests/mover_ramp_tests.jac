@@ -1,3 +1,5 @@
+"""Q2 accelerated moves (g_func.c Think_AccelMove) for plats and doors."""
+
 test "Q2 plats always ramp; doors only with authored accel or decel" {
     plat = q2_mover_ramp("func_plat", {}, 200.0);
     assert plat is not None and plat.accel == 5.0 and plat.decel == 5.0;

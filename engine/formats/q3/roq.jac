@@ -1,3 +1,5 @@
+"""Quake III RoQ films (code/client/cl_cin.c)."""
+
 glob ROQ_FILE: int = 0x1084,
      ROQ_QUAD_INFO: int = 0x1001,
      ROQ_CODEBOOK: int = 0x1002,

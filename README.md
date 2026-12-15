@@ -59,8 +59,9 @@ neojac --version
 The project is a neojac project: `jac.toml` holds its settings and
 `archwire.jac` declares its apps and states which module imports what from
 which, so no module writes an import of another. A module reads as its
-declarations; its bodies are in `impl/<module>.impl.jac` beside it and what
-its comments and docstrings said is in `notes/<module>.md`. `neojac check`
+declarations, opened by a docstring that says what it owns; its bodies are in
+`impl/<module>.impl.jac` beside it and what its comments and other docstrings
+said is in `notes/<module>.md`. `neojac check`
 holds the whole project to that, and `neojac fmt --fix <files>` rewrites code
 to it.
 
@@ -220,10 +221,11 @@ between two layers is a rule the archwire states. `neojac arch` draws them, and
 
 | Layer | Holds | Takes from |
 | --- | --- | --- |
-| `engine` | `engine/` but `core/`: `math`, `physics`, `formats`, `assets`, `console`, `world`, `nav`, `input`, `level`, `render`, `audio`, each a layer inside it | nothing of the project |
+| `engine` | `engine/` but `core/`: `math`, `physics`, `formats`, `assets`, `console`, `world`, `nav`, `input`, `level`, `render`, each a layer inside it | nothing of the project |
+| `audio` | `engine/audio/`: sound effects, feedback and streamed music | `engine` |
 | `workshop` | the studio's parts, `editor/*/`: `geometry`, `model`, `mapfiles`, `compile`, `classes`, `document`, `explorer`, `ui`, `tools` | `engine` |
-| `games` | `rosters` (each game's weapons, items, enemies, arenas), `passion`, `procgen`, `levels` | `engine`, `workshop` (Passion builds its levels with the studio's parts) |
-| `application` | `engine/core/`: the running game | `engine`, `games` |
+| `games` | `rosters` (each game's weapons, items, enemies), `arena` (Q3's ladder, characters and bot files), `screens` (controls, HUD art, Q2's 2D screens), `passion`, `procgen`, `levels` | `engine`, `workshop` (Passion builds its levels with the studio's parts) |
+| `application` | `engine/core/`: the running game | `engine`, `audio`, `games` |
 | `studio` | the editor itself | all of the above |
 | `programs` | `launch`, `main`, `site/`, `tools/` | all of the above |
 | `checks` | `tests/` | all of the above |

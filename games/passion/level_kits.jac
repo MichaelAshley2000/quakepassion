@@ -1,3 +1,5 @@
+"""The palettes of the original levels, read off them by `tools/passion_kits.jac`."""
+
 glob LEVEL_KITS: list[list[str]] = [
     [
         "q1",

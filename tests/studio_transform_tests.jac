@@ -1,3 +1,5 @@
+"""Tests of the studio's transform."""
+
 def about(a: float, b: float, slack: float = 0.01) -> bool;
 def room -> Scene;
 

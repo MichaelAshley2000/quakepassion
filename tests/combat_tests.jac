@@ -1,3 +1,5 @@
+"""Tests of combat."""
+
 test "weapons hit nearest living target consume shells and obey cooldown" {
     world = World();
     far = Opponent(pos=Vec3(x=200.0), health=60);

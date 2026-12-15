@@ -1,3 +1,5 @@
+"""Tests of door flag."""
+
 test "start open reverses the authored path and restores both transforms" {
     for game in ["q1", "q2", "q3"] {
         f = DoorFixture();

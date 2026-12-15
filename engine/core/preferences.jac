@@ -1,3 +1,5 @@
+"""The user's configuration, independent of world snapshots."""
+
 import os;
 import math;
 

@@ -1,3 +1,5 @@
+"""Campaign chain audit: load every Q1 and Q2 map headlessly and report what of its flow stays dead."""
+
 import os;
 
 glob AUDIT_MOVERS: list[str] = [

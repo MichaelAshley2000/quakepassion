@@ -1,3 +1,5 @@
+"""Q3 bot AI: goals by fuzzy item weights (be_ai_goal.c), the ai_dmnet.c node graph, and chats (ai_chat.c)."""
+
 glob ITEM_WEIGHTS: str = """
 weight "item_armor_body" { return 300; }
 weight "item_health" { switch(29) { case 100: return 50; default: return 0; } }

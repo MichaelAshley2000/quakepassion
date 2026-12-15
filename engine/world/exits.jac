@@ -1,3 +1,5 @@
+"""Map-defined campaign exit requests, separate from application loading."""
+
 edge HasExit: World --> LevelExit {}
 
 node LevelExit {

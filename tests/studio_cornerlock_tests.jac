@@ -1,3 +1,5 @@
+"""Two boxes side by side that share the edge at x 64, and a third apart."""
+
 def neighbours -> Scene;
 
 test "a shared corner moved with the lock takes its neighbour's with it, as one step" {

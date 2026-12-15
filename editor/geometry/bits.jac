@@ -1,3 +1,5 @@
+"""What the bits of a brush side's contents and surface flags are called."""
+
 glob Q2_CONTENTS: dict[str, int] = {
     "solid": 0,
     "window": 1,

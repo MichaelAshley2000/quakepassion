@@ -1,3 +1,5 @@
+"""Tests of monster skin."""
+
 test "a Q2 monster below half health shows its bloodied skin until raised" {
     rule = enemy_rule("q2", "monster_infantry", 0);
     assert rule is not None;

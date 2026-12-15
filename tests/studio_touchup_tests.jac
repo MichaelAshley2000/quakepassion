@@ -1,3 +1,5 @@
+"""A terrain four cells by three."""
+
 def terraced -> list[float];
 
 test "a place on a terrain is the corner nearest it and the cell it is in" {

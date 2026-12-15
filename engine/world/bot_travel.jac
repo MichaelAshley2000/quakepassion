@@ -1,3 +1,5 @@
+"""How a Q3 bot travels its AAS route, travel type by travel type, after be_ai_move.c."""
+
 import math;
 
 glob TRAVEL_JUMP_SPEED: float = 270.0,

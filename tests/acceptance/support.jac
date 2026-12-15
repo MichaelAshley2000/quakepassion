@@ -1,3 +1,5 @@
+"""What the acceptance runs share."""
+
 import os;
 import from pathlib { Path }
 

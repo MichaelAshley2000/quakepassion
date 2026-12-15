@@ -1,3 +1,5 @@
+"""Sound effects: a recipe for each family of sound, chosen from the sound's path."""
+
 import math;
 
 obj Tone {

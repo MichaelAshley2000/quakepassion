@@ -1,3 +1,5 @@
+"""Game-owned enemy tuning consumed by shared graph combat behavior."""
+
 obj AttackProfile {
     has name: str = "",
         kind: str = "ranged",

@@ -1,3 +1,5 @@
+"""Prefabs drawn from Quake II's base1, the Outer Base."""
+
 glob BASE1: str = "q2:base1";
 def sparking(build: Raising, x: float, y: float, z: float, direction: int, every: float) -> Cue;
 def charges(build: Raising, cue: Cue, points: list[list[float]], gap: float);

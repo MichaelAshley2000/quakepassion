@@ -1,3 +1,5 @@
+"""BSP spatial graph and Quake 1 asset loading."""
+
 import os;
 import math;
 

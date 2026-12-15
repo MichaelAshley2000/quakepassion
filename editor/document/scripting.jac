@@ -1,3 +1,5 @@
+"""A project's scripts: Jac walkers that the studio runs outside itself."""
+
 glob ASK_KINDS: list[str] = ["set", "fire", "pick", "say", "add"];
 def json_word(text: str) -> str;
 def scene_json(

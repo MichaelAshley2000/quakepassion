@@ -1,3 +1,5 @@
+"""Prefabs drawn from Quake II's hangar2, the Inner Hangar."""
+
 glob HANGAR2: str = "q2:hangar2";
 
 glob HANGAR2_FOES: FoeMix = FoeMix(

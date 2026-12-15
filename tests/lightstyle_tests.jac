@@ -1,3 +1,5 @@
+"""Tests of lightstyle."""
+
 import struct;
 
 test "style letters scale brightness around normal" {

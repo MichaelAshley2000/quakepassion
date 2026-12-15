@@ -1,3 +1,5 @@
+"""An entity as its game shows it when it is spawned: which model or sprite, with which skin, at which frame."""
+
 def is_sprite(path: str) -> bool;
 def class_sprite(game: str, classname: str) -> str;
 

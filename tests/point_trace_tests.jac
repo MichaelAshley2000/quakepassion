@@ -1,3 +1,5 @@
+"""Weapon-sized queries preserve geometry independently of player hull expansion."""
+
 test "point traces hit the actual brush surface and preserve moving model identity" {
     for game in ["q2", "q3"] {
         bsp = brush_map(game, 1);

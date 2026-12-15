@@ -1,3 +1,5 @@
+"""Read originals as blueprints and say how each splits."""
+
 import os;
 import time;
 

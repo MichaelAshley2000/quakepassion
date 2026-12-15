@@ -1,3 +1,5 @@
+"""What the studio knows about entity classes."""
+
 obj FieldInfo {
     has name: str,
         kind: str = "text",

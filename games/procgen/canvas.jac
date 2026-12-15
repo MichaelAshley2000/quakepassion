@@ -1,3 +1,5 @@
+"""Drawing for the 2D art: shapes laid down as coverage, and coverage made into pictures that look cast or cut."""
+
 import math;
 def segment_distance(px: float, py: float, x0: float, y0: float, x1: float, y1: float) -> float;
 def stroke(into: Field, strokes: list[list[tuple[float, float]]], width: float);

@@ -1,3 +1,5 @@
+"""Essences: the level graphs of the original levels a Passion level is made from."""
+
 import os;
 import time;
 def essence_folder -> str;

@@ -1,3 +1,5 @@
+"""Tests of the studio's moving."""
+
 test "Quake's liquids are known by the star their names begin with" {
     assert warps_name("q1:e1m1/*water0") and warps_name("*lava1") and warps_name("q1:*slime");
     assert not warps_name("q1:e1m1/+0slip")

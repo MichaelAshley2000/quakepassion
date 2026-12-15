@@ -1,3 +1,5 @@
+"""Tests of orientation."""
+
 import math;
 
 test "model frames preserve lengths handedness and inverse across pitch and roll" {

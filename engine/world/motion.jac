@@ -1,3 +1,5 @@
+"""The tick boundary of render interpolation (engine/math/interpolation.jac)."""
+
 walker CaptureMotion {
     has tick: int = 0;
 

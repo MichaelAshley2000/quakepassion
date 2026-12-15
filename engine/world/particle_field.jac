@@ -1,3 +1,5 @@
+"""The particles of Q1 (r_part.c) and Q2 (cl_fx.c), and Q3's smoke puffs, as each client makes them."""
+
 import math;
 
 glob PARTICLE_STATIC: int = 0,

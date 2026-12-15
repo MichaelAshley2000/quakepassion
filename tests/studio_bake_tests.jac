@@ -1,3 +1,5 @@
+"""Baking a studio scene: a walled hall with (or without) a doorway across its middle."""
+
 def hall(doorway: bool) -> Scene;
 
 test "a level is cut into cells, each a leaf with the faces that lie in it" {

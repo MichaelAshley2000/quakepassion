@@ -1,3 +1,5 @@
+"""Tests of the studio's axes."""
+
 import math;
 
 def near(one: Vec3, other: Vec3) -> bool;

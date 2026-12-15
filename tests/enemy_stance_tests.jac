@@ -1,3 +1,5 @@
+"""Tests of enemy stance."""
+
 test "player crouching does not move a grounded enemy vertically" {
     collision = CollisionMap();
     collision.add_box(

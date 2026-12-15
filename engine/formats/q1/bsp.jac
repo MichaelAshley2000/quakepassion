@@ -1,3 +1,5 @@
+"""Quake 1 BSP decoding: BSP29, and BSP2, the same file with its counts and indices widened to 32 bits."""
+
 import math;
 import struct;
 def single(value: float) -> float;

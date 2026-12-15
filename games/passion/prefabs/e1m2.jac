@@ -1,3 +1,5 @@
+"""Prefabs drawn from e1m2, the Castle of the Damned."""
+
 glob E1M2: str = "q1:e1m2";
 def e1m2_foe(dice: Stream, danger: float, heavy: bool = False, flying: bool = False) -> str;
 def port_gate(build: Raising, long: int, wide: int, port: Port) -> Cue;

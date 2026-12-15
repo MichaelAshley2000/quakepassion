@@ -1,3 +1,5 @@
+"""Archive access and model adaptation shared by all three games."""
+
 import os;
 
 obj ModelAsset {

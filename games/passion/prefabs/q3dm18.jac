@@ -1,3 +1,5 @@
+"""Prefabs drawn from Quake III's q3dm18, Space Chamber."""
+
 glob Q3DM18: str = "q3:q3dm18",
      Q3DM18_LIGHT: list[str] = ["monster_enforcer", "monster_army"],
      Q3DM18_HEAVY: list[str] = ["monster_shambler"];

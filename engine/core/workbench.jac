@@ -1,3 +1,5 @@
+"""A mode that takes the window from the game: the studio."""
+
 obj SceneView {
     has x: int = 0,
         y: int = 0,

@@ -1,3 +1,5 @@
+"""Quake III BSP46 surfaces, quadratic patches, and cluster visibility."""
+
 import math;
 import struct;
 def lightmap_coordinate(data: bytes, p: int) -> float;

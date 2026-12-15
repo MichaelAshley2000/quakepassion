@@ -1,3 +1,5 @@
+"""What a Q3 bot does about a door in its way, after ai_dmq3.c BotGetActivateGoal."""
+
 import math;
 
 glob CROUCH_MINS: Vec3 = Vec3(x=-15.0, y=-15.0, z=-24.0),

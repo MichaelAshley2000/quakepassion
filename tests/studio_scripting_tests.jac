@@ -1,3 +1,5 @@
+"""Tests of the studio's scripting."""
+
 test "the library kept in the studio is the library in the repository" {
     source = "";
     with open("editor/userland/qp.jac", "r") as file {

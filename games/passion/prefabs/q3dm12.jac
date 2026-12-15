@@ -1,3 +1,5 @@
+"""Prefabs drawn from Quake III's q3dm12, The Dredwerkz: ironworks over lava."""
+
 glob Q3DM12: str = "q3:q3dm12",
      Q3DM12_LIGHT: list[str] = ["monster_enforcer", "monster_ogre"],
      Q3DM12_HEAVY: list[str] = ["monster_demon1"];

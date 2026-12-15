@@ -1,3 +1,5 @@
+"""Q3's PK3 archives in precedence order, and the shader scripts in them."""
+
 import os;
 import from zipfile { ZipFile }
 

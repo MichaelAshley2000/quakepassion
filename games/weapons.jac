@@ -1,3 +1,5 @@
+"""Original base-game arsenals expressed as shared weapon rules."""
+
 def weapon_rules(game: str) -> list[WeaponRule];
 
 glob PASSION_ROLES: list[tuple[str, str, int]] = [

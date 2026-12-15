@@ -1,3 +1,5 @@
+"""Tests of finale."""
+
 def circuit(world: World) -> TeleportTrain;
 
 test "teleport train runs its corner loop at authored speed" {

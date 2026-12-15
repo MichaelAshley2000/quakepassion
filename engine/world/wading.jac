@@ -1,3 +1,5 @@
+"""Q3 bots in liquid."""
+
 walker ImmerseBots {
     has level: Level,
         dt: float;

@@ -1,3 +1,5 @@
+"""Prefabs drawn from e1m7, the House of Chthon."""
+
 glob E1M7: str = "q1:e1m7";
 def e1m7_foe(dice: Stream, danger: float, heavy: bool = False) -> str;
 

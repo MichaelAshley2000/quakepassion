@@ -1,3 +1,5 @@
+"""Swept queries over a pre-expanded collision BSP, independent of game formats."""
+
 node HullCell {
     has normal: Vec3 = Vec3(),
         distance: float = 0.0,

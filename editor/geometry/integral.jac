@@ -1,3 +1,5 @@
+"""Faces put right: laid through whole points where a map's planes have drifted, and tilted to whole angles."""
+
 import math;
 
 def:priv near_whole(value: float) -> float;

@@ -1,3 +1,5 @@
+"""Quake II .cin cinematics (client/cl_cin.c)."""
+
 import struct;
 
 glob CIN_FRAME_RATE: int = 14,

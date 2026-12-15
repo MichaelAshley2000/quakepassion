@@ -1,3 +1,5 @@
+"""The leak finder: whether the inside of a level reaches the void."""
+
 obj LeakReport {
     has sealed: bool = True,
         path: list[Vec3] = [],

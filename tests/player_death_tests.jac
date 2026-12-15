@@ -1,3 +1,5 @@
+"""The player's own death: the world running on around the body, and what brings the player back."""
+
 import math;
 
 glob TICK: float = 1.0 / 120.0;

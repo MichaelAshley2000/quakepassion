@@ -1,3 +1,5 @@
+"""g_client.c's body queue."""
+
 glob BODY_QUEUE_SIZE: int = 8;
 
 node Corpse(Entity) {

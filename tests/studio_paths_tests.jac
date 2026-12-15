@@ -1,3 +1,5 @@
+"""Tests of the studio's paths."""
+
 test "a path is every corner reached from one of them, either way" {
     scene = Scene(game="q1", name="studio:test");
     first = scene.add_item({

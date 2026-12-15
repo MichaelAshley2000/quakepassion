@@ -1,3 +1,5 @@
+"""Raylib window, camera, overlay, and graybox rendering boundary."""
+
 import os;
 
 import from raylib {

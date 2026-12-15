@@ -1,3 +1,5 @@
+"""Movers push what they carry or meet in each body's own box (SV_PushMove, SV_Push, G_MoverPush)."""
+
 import math;
 
 def lift_fixture(game: str) -> DoorFixture;

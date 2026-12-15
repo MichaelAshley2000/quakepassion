@@ -1,3 +1,5 @@
+"""Music made by code: a small sequencer playing synthesized instruments, with a style for each game."""
+
 import math;
 
 glob SCALES: dict[str, list[int]] = {

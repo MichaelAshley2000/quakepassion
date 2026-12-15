@@ -1,3 +1,5 @@
+"""Brushwork: an arranged, dressed expedition as the brushes and entities a map file holds."""
+
 def shell_brushes(mass: Massing, spaces: dict[int, Space]) -> list[list[Side]];
 def shell_brush_steps(
     mass: Massing, spaces: dict[int, Space], found: list[list[Side]]

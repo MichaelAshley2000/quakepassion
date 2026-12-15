@@ -1,3 +1,5 @@
+"""Characters made by code: the monsters of Quake and Quake II and the players of all three games, with their animations."""
+
 import math;
 
 node Bone {

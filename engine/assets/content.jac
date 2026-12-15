@@ -1,3 +1,5 @@
+"""Content packs: the games and what was published on top of them."""
+
 import os;
 
 glob PATH_SEPARATOR: str = ";";

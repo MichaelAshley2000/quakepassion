@@ -1,3 +1,5 @@
+"""Bake one game's generated assets without starting the game."""
+
 import os;
 import sys;
 import time;

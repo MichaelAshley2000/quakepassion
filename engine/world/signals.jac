@@ -1,3 +1,5 @@
+"""Shared activation graph. Relays forward; consumers drain queued requests."""
+
 edge Targets: Signal --> Signal {}
 
 edge Kills: Signal --> Signal {}

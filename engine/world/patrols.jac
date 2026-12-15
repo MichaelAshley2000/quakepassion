@@ -1,3 +1,5 @@
+"""Idle patrols and combat points."""
+
 edge Patrols: Opponent --> TrackPoint {}
 
 edge Holds: Opponent --> TrackPoint {}

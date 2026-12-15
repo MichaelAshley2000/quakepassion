@@ -1,3 +1,5 @@
+"""Tests of the studio's rectlift."""
+
 test "a falloff is so many units, or a share of the rectangle's shorter side" {
     assert falloff_of("64", 256.0, 128.0) == 64.0 and falloff_of("0", 256.0, 128.0) == 0.0;
     assert falloff_of("50%", 256.0, 128.0) == 64.0 and falloff_of("50%", 128.0, 256.0) == 64.0;

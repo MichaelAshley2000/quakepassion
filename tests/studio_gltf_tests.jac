@@ -1,3 +1,5 @@
+"""Tests of the studio's gltf."""
+
 import struct;
 
 def about(a: float, b: float, slack: float = 0.001) -> bool;

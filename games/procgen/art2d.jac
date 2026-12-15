@@ -1,3 +1,5 @@
+"""The 2D art: console fonts, status bar numbers, faces and icons, menu titles, crosshairs and level shots."""
+
 import math;
 
 def ramp_text(text: str) -> list[Rgb];

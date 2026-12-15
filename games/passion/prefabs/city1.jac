@@ -1,3 +1,5 @@
+"""Prefabs drawn from Quake II's city1, the Outer Courts of the Strogg city."""
+
 glob CITY1: str = "q2:city1";
 
 glob CITY1_FOES: FoeMix = FoeMix(

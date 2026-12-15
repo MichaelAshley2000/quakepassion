@@ -1,3 +1,5 @@
+"""The game loop: input → fixed-timestep ticks → render."""
+
 import math;
 import time;
 

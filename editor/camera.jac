@@ -1,3 +1,5 @@
+"""The studio's free camera, and the geometry of looking through it."""
+
 import math;
 
 glob CAMERA_PITCH_LIMIT: float = 1.55;

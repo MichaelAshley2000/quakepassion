@@ -1,3 +1,5 @@
+"""Q3 bots and what stands in their way (ai_dmq3.c BotAIPredictObstacles, BotAIBlocked)."""
+
 def door_strip -> Aas;
 def door_map(health: str = "0") -> Bsp;
 def door_world(world: World) -> Door;

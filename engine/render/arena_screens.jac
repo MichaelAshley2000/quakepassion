@@ -1,3 +1,5 @@
+"""Q3's arena screens in its own 2D art, on the 640x480 virtual screen scaled to the window's height and centred."""
+
 import math;
 
 import from raylib { BeginBlendMode, EndBlendMode, rlSetBlendFactors }

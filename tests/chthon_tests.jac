@@ -1,3 +1,5 @@
+"""Tests of chthon."""
+
 import math;
 
 obj ChthonFixture {

@@ -1,3 +1,5 @@
+"""A model's frames played: the next frame in a range, the frame between two, and the edges that face the eye."""
+
 def frame_after(frame: int, first: int, last: int, count: int, loops: bool = True) -> int;
 def edges_between(
     first: list[list[Vec3]], second: list[list[Vec3]], share: float

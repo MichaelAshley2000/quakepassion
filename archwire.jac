@@ -1,79 +1,110 @@
 graph layers {
+    """The runtime every game shares: its math, files, world, levels, and what it draws and plays."""
     layer engine {
+        """Vectors, boxes, orientations and interpolation."""
         layer math { engine.math.*; }
 
+        """Tracing and colliding against brushes and curved patches."""
         layer physics { engine.physics.*; }
 
+        """Readers for the games' file formats: maps, models, bot files, films and the Quake I and II formats."""
         layer formats { engine.formats.*; }
 
+        """The games' paks and pk3s, and the catalog of content and materials read from them."""
         layer assets { engine.assets.*; }
 
+        """Console variables and the shell that runs their commands."""
         layer console { engine.console.*; }
 
+        """The live world: its bodies, area portals, arenas and bots."""
         layer world { engine.world.*; }
 
+        """Compiling a level's navigation for those who move through it."""
         layer nav { engine.nav.*; }
 
+        """Keys, mice and pads, read as the actions the game takes."""
         layer input { engine.input.*; }
 
+        """A level as a graph: extracted, planned, routed, solved and proved."""
         layer level { engine.level.*; }
 
+        """Drawing the world, its models, effects, particles and HUD on the GPU."""
         layer render { engine.render.*; }
-
-        layer audio { engine.audio.*; }
     }
 
+    """The editor's parts: geometry, models, map files, compiling, and the tools and UI over them."""
     layer workshop {
+        """Brushes, faces and CSG: the geometry a map is built from."""
         layer geometry { editor.geometry.*; }
 
+        """Models as documents: meshes, bones, skins and their files."""
         layer model { editor.model.*; }
 
+        """The files the editor reads and writes: maps, archives, images, textures and sounds."""
         layer mapfiles { editor.formats.*; }
 
+        """Compiling a map to a playable level: baking, lighting, culling and finding leaks."""
         layer compile { editor.compile.*; }
 
+        """The registry of entity classes a map can place."""
         layer classes { editor.classes.*; }
 
+        """The open scene: editing it, scripting it, and playing it to test."""
         layer document { editor.document.*; }
 
+        """Browsing a game's assets: its materials, models, shaders and sounds."""
         layer explorer { editor.assets.*; }
 
+        """The editor's widgets, canvas and input."""
         layer ui { editor.ui.*; }
 
+        """The editor's tools: makers, packers, installers and scripts."""
         layer tools { editor.tools.*; }
     }
 
+    """The games themselves: their rosters, Passion's generated expeditions and their levels."""
     layer games {
+        """Who fights and how: enemies, opponents, weapons, pickups, deaths, gibs and fixtures."""
         layer rosters {
-            games.arena_character
-                | games.arenas
-                | games.botfiles
-                | games.controls
-                | games.deaths
+            games.deaths
                 | games.enemies
                 | games.fixtures
                 | games.gibs
-                | games.hud_art
                 | games.items
                 | games.opponents
-                | games.q2_layouts
                 | games.viewweapons
                 | games.weapons;
         }
 
+        """Quake III's arena ladder, its characters and its bots' files."""
+        layer arena { games.arena_character | games.arenas | games.botfiles; }
+
+        """Each game's controls, status bar art and Quake II's 2D screens."""
+        layer screens { games.controls | games.hud_art | games.q2_layouts; }
+
+        """Passion: expeditions generated from the games' blueprints and kits."""
         layer passion { games.passion.*; }
 
+        """Procedural art: images, glyphs, characters and films generated for Passion."""
         layer procgen { games.procgen.*; }
 
+        """The sources of a game's levels, and the dev arena."""
         layer levels { games.levels | games.dev.*; }
     }
 
+    """Sound effects, feedback and streamed music."""
+    layer audio { engine.audio.*; }
+
+    """The running game: its app, campaign, menus, saves and console."""
     layer application { engine.core.*; }
 
+    """The studio: QuakePassion's editing mode, its camera, projects and userland."""
     layer studio { editor.camera | editor.project | editor.studio | editor.userland.*; }
 
+    """The programs: the game, its launch, the web page and the tools."""
     layer programs { launch | main | site.* | tools.*; }
 
+    """The tests: unit suites and acceptance runs."""
     layer checks { tests.*; }
 }
 
@@ -96,7 +127,7 @@ graph spaces {
 }
 
 graph import {
-    edge Math: math --> physics
+    edge Math: math --> arena | physics
         | formats
         | assets
         | world
@@ -121,7 +152,7 @@ graph import {
         | checks
         | programs;
     edge Physics: physics --> formats | world | nav | level | render | geometry | passion | checks;
-    edge Formats: formats --> assets
+    edge Formats: formats --> arena | screens | assets
         | world
         | nav
         | level
@@ -142,7 +173,7 @@ graph import {
         | studio
         | checks
         | programs;
-    edge Assets: assets --> world
+    edge Assets: assets --> arena | screens | world
         | render
         | audio
         | mapfiles
@@ -164,7 +195,7 @@ graph import {
         | studio
         | programs
         | checks;
-    edge World: world --> nav
+    edge World: world --> arena | screens | nav
         | level
         | render
         | audio
@@ -189,7 +220,7 @@ graph import {
         | studio
         | checks
         | programs;
-    edge Render: render --> rosters | procgen | application | studio | programs | checks;
+    edge Render: render --> screens | procgen | application | studio | programs | checks;
     edge Audio: audio --> application | checks;
     edge Geometry: geometry --> mapfiles | compile | document | tools | passion | studio | checks;
     edge Model: model --> mapfiles | explorer | procgen | studio | checks;
@@ -200,13 +231,15 @@ graph import {
     edge Explorer: explorer --> tools | passion | studio | checks;
     edge Ui: ui --> tools | studio | checks | programs;
     edge Tools: tools --> studio | programs | checks;
-    edge Rosters: rosters --> passion | application | studio | checks | programs;
+    edge Rosters: rosters --> screens | passion | application | studio | checks | programs;
+    edge Arena: arena --> rosters | screens | application | studio | checks;
+    edge Screens: screens --> application | checks;
     edge Passion: passion --> procgen | levels | application | programs | checks;
     edge Procgen: procgen --> application | programs;
     edge Levels: levels --> application | studio | programs;
     edge Application: application --> studio | programs | checks;
     edge Studio: studio --> programs | checks;
-    edge Engine: engine --> application | studio | programs | checks | workshop | games;
+    edge Engine: engine --> audio | application | studio | programs | checks | workshop | games;
     edge Workshop: workshop --> studio | programs | checks | games;
     edge Games: games --> application | studio | programs | checks;
 

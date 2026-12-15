@@ -1,3 +1,5 @@
+"""Tests of enemy pain."""
+
 test "infantry pain lasts for its full sequence and does not wrap the last pose" {
     rule = enemy_rule("q2", "monster_infantry");
     assert rule is not None;

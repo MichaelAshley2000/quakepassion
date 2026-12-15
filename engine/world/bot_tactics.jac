@@ -1,3 +1,5 @@
+"""Q3 bot combat after ai_dmq3.c."""
+
 import math;
 
 edge Arms: Opponent --> WeaponKit {

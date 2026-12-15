@@ -1,3 +1,5 @@
+"""Prefabs drawn from Quake II's mine3, the Drilling Area."""
+
 glob MINE3: str = "q2:mine3";
 
 glob MINE3_FOES: FoeMix = FoeMix(

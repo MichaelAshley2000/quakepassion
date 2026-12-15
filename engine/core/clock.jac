@@ -1,3 +1,5 @@
+"""Fixed-timestep accumulator."""
+
 obj Clock {
     has tick_rate: float = 0.05,
         max_ticks_per_frame: int = 5,

@@ -1,3 +1,5 @@
+"""Textured polygons added to the scene one at a time (Q3 RE_AddPolyToScene)."""
+
 import struct;
 
 import from raylib {

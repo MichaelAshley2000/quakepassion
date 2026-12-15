@@ -1,3 +1,5 @@
+"""Kits: the materials of each district, taken from the original levels."""
+
 obj Kit {
     has name: str,
         game: str,

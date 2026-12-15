@@ -1,3 +1,5 @@
+"""Snapping to the studio's grid: boxes off it, a sliver snapping would flatten, and a start standing off it."""
+
 def crooked -> Scene;
 
 test "a map off the grid is counted, forced on to it, and what would fall flat is left" {

@@ -1,3 +1,5 @@
+"""Decode raylib PNG captures and compare their actual pixels."""
+
 import struct;
 import zlib;
 import from pathlib { Path }

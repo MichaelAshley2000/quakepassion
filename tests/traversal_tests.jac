@@ -1,3 +1,5 @@
+"""Tests of traversal."""
+
 def traversal_box -> CollisionMap;
 
 test "teleport swept contact updates pose and velocity without chaining old contacts" {

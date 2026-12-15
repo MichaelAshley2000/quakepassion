@@ -1,3 +1,5 @@
+"""Tests of Q2 roster expansion."""
+
 def floor_map -> CollisionMap;
 
 test "gunner chaingun burst refires and grenades need distance" {

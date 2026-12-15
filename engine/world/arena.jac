@@ -1,3 +1,5 @@
+"""Local free-for-all matches as a graph."""
+
 obj Obituary {
     has victim: Actor,
         killer: Actor | None,

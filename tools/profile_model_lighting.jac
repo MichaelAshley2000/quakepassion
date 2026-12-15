@@ -1,3 +1,5 @@
+"""Native Q1/Q2 model lighting cost."""
+
 import os;
 
 import from raylib { GetTime }

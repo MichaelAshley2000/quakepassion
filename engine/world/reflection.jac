@@ -1,3 +1,5 @@
+"""The player's own body, which Q3 draws only where the player can see themselves."""
+
 node PlayerBody(Entity) {
     has body: PlayerRig = PlayerRig(),
         seconds: float = -1.0,

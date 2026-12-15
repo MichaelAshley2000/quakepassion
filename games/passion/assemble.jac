@@ -1,3 +1,5 @@
+"""A level assembled from prefabs: a chain of them chosen by the seed, laid out and raised (`prefab.jac`)."""
+
 import os;
 
 glob DERIVED_SOURCES: list[str] = ["q1:e1m1", "q1:e1m2"];

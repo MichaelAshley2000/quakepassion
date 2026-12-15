@@ -1,3 +1,5 @@
+"""Tests of the studio's shadertext."""
+
 glob WALL: str = "textures/try/wall\n"
     "{\n"
     "    surfaceparm nodraw\n"

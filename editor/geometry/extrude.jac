@@ -1,3 +1,5 @@
+"""Sweeps: a flat outline carried along a line or a path of points, leaving convex brushes along it."""
+
 import math;
 
 glob PROFILE_KINDS: list[str] = ["square", "round", "ridge", "ell", "tee", "channel", "rail"];

@@ -1,3 +1,5 @@
+"""Steps of a build beyond the studio's own."""
+
 obj Place {
     has entity: int,
         brush: int = -1,

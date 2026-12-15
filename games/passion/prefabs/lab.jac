@@ -1,3 +1,5 @@
+"""Prefabs drawn from Quake II's lab, the Research Lab."""
+
 glob LAB: str = "q2:lab";
 
 glob LAB_FOES: FoeMix = FoeMix(

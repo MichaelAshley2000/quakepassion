@@ -1,3 +1,5 @@
+"""Tests of level menu."""
+
 import struct;
 
 test "map catalogue deduplicates archives and sorts map names" {

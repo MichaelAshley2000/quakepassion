@@ -1,3 +1,5 @@
+"""Namespaced access to independently owned source-game archives."""
+
 obj AssetCatalog {
     has game: str,
         directory: str,

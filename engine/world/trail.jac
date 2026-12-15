@@ -1,3 +1,5 @@
+"""Q2's player trail (p_trail.c)."""
+
 import math;
 
 glob TRAIL_LENGTH: int = 8;

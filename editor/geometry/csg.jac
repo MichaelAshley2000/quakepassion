@@ -1,3 +1,5 @@
+"""Brushes cut by brushes: what is left of one outside another, what two share, and two joined into one."""
+
 glob CSG_SLIVER: float = 0.001;
 def same_plane(first: Plane3, second: Plane3) -> bool;
 def pruned_sides(sides: list[Side]) -> list[Side];

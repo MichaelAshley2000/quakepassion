@@ -1,3 +1,5 @@
+"""Tests of the studio's spot."""
+
 import math;
 
 def close(a: Vec3 | None, b: Vec3) -> bool;

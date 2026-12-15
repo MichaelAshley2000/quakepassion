@@ -1,3 +1,5 @@
+"""A patch as the games would make it."""
+
 def lattice_edges(rows: list[list[Vec3]]) -> list[list[Vec3]];
 def patch_takes(width: int, height: int, points: list[Vec3]) -> bool;
 def render_rows(

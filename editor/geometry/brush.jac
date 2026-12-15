@@ -1,3 +1,5 @@
+"""Convex brushes: the solid geometry a document is built from."""
+
 import math;
 
 glob BRUSH_REACH: float = 65536.0;

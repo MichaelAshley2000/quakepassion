@@ -1,3 +1,5 @@
+"""Campaign rosters and local arena training bots populated from map entities."""
+
 import math;
 def named_frame(known: list[str], name: str, result: list[int]) -> int;
 def frame_indices(

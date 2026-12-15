@@ -1,3 +1,5 @@
+"""How the view reacts to the body."""
+
 import math;
 
 obj ScreenTint {

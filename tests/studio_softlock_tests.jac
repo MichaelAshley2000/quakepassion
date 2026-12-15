@@ -1,3 +1,5 @@
+"""A floor and a start: a level with nothing to go wrong in it."""
+
 def yard(game: str = "q1") -> Scene;
 def said(scene: Scene) -> list[str];
 

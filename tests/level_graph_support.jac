@@ -1,3 +1,5 @@
+"""Small level graphs built by hand for the level graph's tests."""
+
 def row_place(area: int) -> Place;
 def row_graph(count: int) -> LevelGraph;
 def place_of(atlas: LevelGraph, area: int) -> Place;

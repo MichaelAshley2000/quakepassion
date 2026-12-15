@@ -1,3 +1,5 @@
+"""Tests of the studio's modelmarks."""
+
 def close(a: Vec3, b: Vec3) -> bool;
 
 test "a mark is a cross, a box or a diamond about its point" {

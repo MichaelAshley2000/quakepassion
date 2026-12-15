@@ -1,3 +1,5 @@
+"""Tests of secret door."""
+
 def secret_fixture(
     flags: int = 0, named: bool = False, game: str = "q1", hold: str = "5"
 ) -> DoorFixture;

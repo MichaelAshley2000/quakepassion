@@ -1,3 +1,5 @@
+"""Tests of navigation."""
+
 def nav_box(collision: CollisionMap, lo: Vec3, hi: Vec3);
 
 def nav_floor -> CollisionMap;

@@ -1,3 +1,5 @@
+"""Shapes and set-pieces Quake II's mines and factory share in their prefabs."""
+
 def slab(build: Raising, x0: int, y0: int, x1: int, y1: int, z: int, thick: int = 1);
 def hurt(
     build: Raising, x0: float, y0: float, z0: float, x1: float, y1: float, z1: float, damage: int

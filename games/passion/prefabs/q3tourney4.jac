@@ -1,3 +1,5 @@
+"""Prefabs drawn from Quake III's q3tourney4, Vertical Vengeance."""
+
 glob STOREY: int = 15;
 
 glob Q3TOURNEY4: str = "q3:q3tourney4",

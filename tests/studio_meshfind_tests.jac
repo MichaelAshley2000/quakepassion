@@ -1,3 +1,5 @@
+"""Tests of the studio's meshfind."""
+
 test "a point and a triangle are found by number, and said" {
     square = Mesh(
         points=[Vec3(), Vec3(x=8.0), Vec3(x=8.0, y=8.0), Vec3(y=8.0), Vec3(x=1.5, y=2.25, z=3.0)],

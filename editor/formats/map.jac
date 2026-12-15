@@ -1,3 +1,5 @@
+"""The .map text format: entities as key/value pairs, each holding the brushes that make it."""
+
 obj MapPatch {
     has width: int = 0,
         height: int = 0,

@@ -1,3 +1,5 @@
+"""Prefabs drawn from Quake III's q3dm15, Demon Keep."""
+
 glob Q3DM15: str = "q3:q3dm15",
      Q3DM15_LIGHT: list[str] = ["monster_knight", "monster_hell_knight"],
      Q3DM15_HEAVY: list[str] = ["monster_demon1"];

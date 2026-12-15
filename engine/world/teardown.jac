@@ -1,3 +1,5 @@
+"""Level teardown."""
+
 walker Teardown {
     has roots: list[Node] = [],
         seen: set[Node] = set(),

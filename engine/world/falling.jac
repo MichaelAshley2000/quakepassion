@@ -1,3 +1,5 @@
+"""Q2 func_object (g_misc.c)."""
+
 node FallingObject {
     has model: int,
         faces: list[int] = [],

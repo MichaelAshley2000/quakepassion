@@ -1,3 +1,5 @@
+"""Quake II's accelerated moves (g_func.c Think_AccelMove)."""
+
 import math;
 
 obj MoverRamp {

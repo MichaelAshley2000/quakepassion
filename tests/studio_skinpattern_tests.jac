@@ -1,3 +1,5 @@
+"""Tests of the studio's skinpattern."""
+
 def covered(pattern: str, grain: int, wide: int, tall: int) -> int;
 
 test "a pattern covers some texels and leaves others" {

@@ -1,3 +1,5 @@
+"""Q3's 3D status bar icons (cg_draw3dIcons 1, the default)."""
+
 import math;
 
 glob ICON_RESOLUTION: int = 256;

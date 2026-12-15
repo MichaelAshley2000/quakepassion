@@ -1,3 +1,5 @@
+"""What breaks the big floors of the Quake II base, depot, warehouse and prison stretches into rooms."""
+
 def spaced_boulders(
     build: Raising,
     dice: Stream,

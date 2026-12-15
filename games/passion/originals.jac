@@ -1,3 +1,5 @@
+"""The original levels Passion takes its essences from."""
+
 glob ORIGINALS_Q1: list[str] = [
     "e1m1",
     "e1m2",

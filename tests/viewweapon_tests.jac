@@ -1,3 +1,5 @@
+"""The view weapon's frames at each tenth of a second, with the trigger held and shots fired."""
+
 def gun_frames(
     rule: ViewWeaponRule,
     animation: GunAnimation,

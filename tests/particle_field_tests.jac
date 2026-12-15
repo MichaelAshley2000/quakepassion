@@ -1,3 +1,5 @@
+"""Particles, trails, puffs and dynamic lights as the original clients make them."""
+
 import math;
 
 test "Q1 rocket trails drop fire every 3 units that rises and burns through ramp3" {

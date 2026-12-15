@@ -1,3 +1,5 @@
+"""Monster steps (engine/world/monster_move.jac) against results worked by hand from Q1 sv_move.c and Q2 m_move.c."""
+
 import math;
 
 glob STEP_MINS: Vec3 = Vec3(x=-16.0, y=-16.0, z=-24.0),

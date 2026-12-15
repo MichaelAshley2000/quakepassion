@@ -1,3 +1,5 @@
+"""Two things a pointer does that a grid does not."""
+
 def loop_inside(loop: list[int], x: int, y: int) -> bool;
 def loop_thinned(loop: list[int], most: int = 48) -> list[int];
 def:priv nearest_on(point: Vec3, first: Vec3, second: Vec3) -> Vec3;

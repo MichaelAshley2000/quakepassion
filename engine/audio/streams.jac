@@ -1,3 +1,5 @@
+"""Sound the engine decodes and feeds itself, sample block by sample block."""
+
 import from raylib {
     IsAudioStreamPlaying,
     IsAudioStreamProcessed,

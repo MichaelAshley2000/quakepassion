@@ -1,3 +1,5 @@
+"""Which sounds reach the player."""
+
 obj HearingRule {
     has started: str = "",
         loops: str = "",

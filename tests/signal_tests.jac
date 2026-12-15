@@ -1,3 +1,5 @@
+"""Tests of signal."""
+
 test "activation relays fan out once through cycles" {
     source = Signal();
     relay = Signal(relay=True);

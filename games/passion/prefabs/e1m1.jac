@@ -1,3 +1,5 @@
+"""Prefabs drawn from e1m1, the Slipgate Complex."""
+
 glob E1M1: str = "q1:e1m1";
 def e1m1_foe(dice: Stream, danger: float, heavy: bool = False) -> str;
 def e1m1_reward(dice: Stream) -> str;

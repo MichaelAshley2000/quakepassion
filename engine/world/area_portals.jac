@@ -1,3 +1,5 @@
+"""Area portals as the games open and close them."""
+
 edge HasAreaPortal: World --> AreaPortal {}
 
 edge OpensPortal: Door --> AreaPortal {

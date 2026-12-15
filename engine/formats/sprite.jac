@@ -1,3 +1,5 @@
+"""Archive-independent sprite frames and named projectile effects."""
+
 obj SpriteFrame {
     has width: int,
         height: int,

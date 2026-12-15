@@ -1,3 +1,5 @@
+"""Prefabs drawn from Quake III's q3dm7, Temple of Retribution."""
+
 glob Q3DM7: str = "q3:q3dm7",
      Q3DM7_LIGHT: list[str] = ["monster_knight", "monster_wizard"],
      Q3DM7_HEAVY: list[str] = ["monster_hell_knight"];

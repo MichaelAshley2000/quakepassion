@@ -1,3 +1,5 @@
+"""Meshes made from nothing, each filling a box: a ball, a dome, a cone, a double cone, a cylinder, a flat fan and a ring."""
+
 import math;
 
 glob PRIMITIVE_KINDS: list[str] = ["sphere", "dome", "cone", "bicone", "cylinder", "fan", "torus"];

@@ -1,3 +1,5 @@
+"""Q3 player characters: their tagged part models, animation table, sounds and the weapons they hold."""
+
 glob Q3_HELD_WEAPONS: dict[str, str] = {
          "gauntlet": "models/weapons2/gauntlet/gauntlet.md3",
          "machinegun": "models/weapons2/machinegun/machinegun.md3",

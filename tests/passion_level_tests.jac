@@ -1,3 +1,5 @@
+"""Tests of passion level."""
+
 import os;
 def passion_assets -> str;
 

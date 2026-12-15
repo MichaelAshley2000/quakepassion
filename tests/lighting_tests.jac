@@ -1,3 +1,5 @@
+"""Tests of lighting."""
+
 test "baked lighting respects blockers surface normals and light color" {
     collision = CollisionMap();
     lamp = Lamp(origin=Vec3(z=100.0), color=Vec3(x=1.0, y=0.5, z=0.25));

@@ -1,3 +1,5 @@
+"""Prefabs: pieces of level drawn from a stretch of an original, made again by code and varied by a seed."""
+
 import math;
 import os;
 

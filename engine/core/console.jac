@@ -1,3 +1,5 @@
+"""The drop-down console (console.c, keys.c Key_Console, cl_console.c)."""
+
 import from raylib { BeginBlendMode, EndBlendMode, GetClipboardText, GetTime }
 
 glob CONSOLE_COLORS: list[list[int]] = [

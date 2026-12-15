@@ -1,3 +1,5 @@
+"""Which monsters gib, and into what, from the original die functions."""
+
 def q1_gibs(
     threshold: int, head: str, pieces: list[str], sound: str = "sound/player/udeath.wav"
 ) -> GibRule;

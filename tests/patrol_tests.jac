@@ -1,3 +1,5 @@
+"""Tests of patrol."""
+
 def floor -> CollisionMap;
 
 def monster(game: str, kind: str, pos: Vec3) -> Opponent;

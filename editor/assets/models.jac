@@ -1,3 +1,5 @@
+"""Models from the games' archives, for looking at."""
+
 obj ModelLook {
     has game: str = "",
         name: str = "",

@@ -1,3 +1,5 @@
+"""The studio's interface is a graph."""
+
 edge Child: Widget --> Widget {}
 
 edge Layer: Stage --> Widget {}

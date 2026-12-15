@@ -1,3 +1,5 @@
+"""Tests of the studio's modelfile."""
+
 def about(a: float, b: float, slack: float = 0.01) -> bool;
 def crate -> Mesh;
 def lifting -> ModelDoc;

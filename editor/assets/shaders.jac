@@ -1,3 +1,5 @@
+"""Quake III shader scripts as text the studio reads, checks and changes."""
+
 obj ShaderStage {
     has lines: list[str] = [],
         line: int = 0;

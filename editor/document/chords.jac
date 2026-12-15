@@ -1,3 +1,5 @@
+"""The studio's own keys, held by the engine's binding system."""
+
 glob CHORD_LAYERS: list[str] = ["", "ctrl+", "shift+", "ctrl+shift+"];
 def chord_parts(chord: str) -> tuple[str, str];
 def layer_of(layers: dict[str, Keyboard], held: str) -> Keyboard;

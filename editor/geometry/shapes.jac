@@ -1,3 +1,5 @@
+"""Shapes built of brushes: each fills a box and comes back as convex brushes, one or many."""
+
 import math;
 def:priv tidy(value: float) -> float;
 

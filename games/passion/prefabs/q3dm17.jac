@@ -1,3 +1,5 @@
+"""Prefabs drawn from Quake III's q3dm17, The Longest Yard."""
+
 glob Q3DM17: str = "q3:q3dm17",
      Q3DM17_LIGHT: list[str] = ["monster_wizard", "monster_army"],
      Q3DM17_HEAVY: list[str] = ["monster_hell_knight"];

@@ -1,3 +1,5 @@
+"""Initial ordered Q3 model shader stages; archive/image resolution stays separate."""
+
 obj ModelMaterial {
     has stages: list[ModelStage] = [],
         two_sided: bool = False,

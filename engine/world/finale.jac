@@ -1,3 +1,5 @@
+"""Q1's last encounter: the spiked teleport train, the telefrag into Shub-Niggurath and the finale timeline."""
+
 import math;
 
 edge HasTeleportTrain: World --> TeleportTrain {}

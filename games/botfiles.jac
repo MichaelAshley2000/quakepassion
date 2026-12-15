@@ -1,3 +1,5 @@
+"""Q3 botlib bot files (botfiles/ in the game's pk3s)."""
+
 glob BOT_WEAPON_NAMES: dict[str, str] = {
     "GAUNTLET": "gauntlet",
     "MACHINEGUN": "machinegun",

@@ -1,3 +1,5 @@
+"""Tests of spawn filter."""
+
 test "campaign difficulty applies to every entity and preserves authored input" {
     for game in ["q1", "q2"] {
         for kind in ["trigger_always", "monster_army", "item_health", "func_door"] {

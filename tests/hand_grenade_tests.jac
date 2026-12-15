@@ -1,3 +1,5 @@
+"""Tests of hand grenade."""
+
 def grenades(player: Player, state: CombatState);
 
 test "early release waits for priming and consumes one grenade on throw" {

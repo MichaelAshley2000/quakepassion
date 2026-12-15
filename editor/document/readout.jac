@@ -1,3 +1,5 @@
+"""The developer's readout: what the figures the system gives are, in the words the status bar shows."""
+
 def resident_megabytes(said: str) -> float;
 def memory_words(megabytes: float) -> str;
 def flash_level(now: float, last: float, span: float = 1.0) -> float;

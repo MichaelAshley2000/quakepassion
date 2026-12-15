@@ -1,3 +1,5 @@
+"""The engine's own navigation compiler."""
+
 import math;
 
 obj NavRules {

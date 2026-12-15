@@ -1,3 +1,5 @@
+"""A space: one room or passage of a Passion level, as the sculptor found it."""
+
 node Space {
     has id: int,
         role: str = "room",

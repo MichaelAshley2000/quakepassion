@@ -1,3 +1,5 @@
+"""Tests of content pack."""
+
 import os;
 import tempfile;
 

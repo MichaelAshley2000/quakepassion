@@ -1,3 +1,5 @@
+"""What a tool of the studio is, and what it may ask of the studio."""
+
 obj PanelSpec {
     has title: str = "",
         text: str = "",

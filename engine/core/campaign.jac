@@ -1,3 +1,5 @@
+"""Visited-map snapshots and a data-only campaign save envelope."""
+
 edge Visited: Campaign --> MapState {}
 
 node Campaign {

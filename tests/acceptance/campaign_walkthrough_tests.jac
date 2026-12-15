@@ -1,3 +1,5 @@
+"""Walk the whole Q1 and Q2 campaigns through the real game loop."""
+
 import os;
 import math;
 import time;

@@ -1,3 +1,5 @@
+"""More of the toolkit's controls."""
+
 node ComboList(Widget) {
     has rows: list[str] = [],
         lit: int = -1,

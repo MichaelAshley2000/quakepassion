@@ -1,3 +1,5 @@
+"""A Q3 bot's personality: the botlib characteristics, fuzzy weights and chats that drive its aim and tactics."""
+
 obj CampState {
     has camping: bool = False,
         goal: BotGoal | None = None,

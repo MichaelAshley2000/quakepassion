@@ -1,3 +1,5 @@
+"""Input sampling. The only place (with keys.jac) that reads raylib input state; everything downstream consumes an Intent."""
+
 import from raylib {
     DisableCursor,
     EnableCursor,

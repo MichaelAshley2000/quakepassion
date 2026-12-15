@@ -1,3 +1,5 @@
+"""Prefabs drawn from Quake III's q3dm11, Deva Station."""
+
 glob Q3DM11: str = "q3:q3dm11",
      Q3DM11_LIGHT: list[str] = ["monster_army", "monster_enforcer"],
      Q3DM11_HEAVY: list[str] = ["monster_ogre"];

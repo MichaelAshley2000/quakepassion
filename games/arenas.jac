@@ -1,3 +1,5 @@
+"""Q3's single-player arena ladder and bot roster, read from scripts/arenas.txt and scripts/bots.txt."""
+
 import os;
 
 obj ArenaInfo {

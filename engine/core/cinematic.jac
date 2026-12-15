@@ -1,3 +1,5 @@
+"""Films and end pictures on the screen (Quake II client/cl_cin.c, Quake III code/client/cl_cin.c)."""
+
 import from raylib {
     rlBegin,
     rlColor4ub,

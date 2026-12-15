@@ -1,3 +1,5 @@
+"""Tests of shoot button."""
+
 test "shoot buttons accumulate damage and emit only at the pressed endpoint" {
     for game in ["q1", "q2"] {
         f = DoorFixture();

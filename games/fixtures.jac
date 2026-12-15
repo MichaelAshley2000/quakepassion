@@ -1,3 +1,5 @@
+"""Original decorative models and ambient emitters from map entities."""
+
 import math;
 
 obj FixtureRule {

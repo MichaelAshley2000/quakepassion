@@ -1,3 +1,5 @@
+"""Run frames until the scripted steps are played, plus one to settle."""
+
 def play(stage: Stage, source: UiSource);
 
 test "a bar between two views asks for the share the pointer is dragged to" {

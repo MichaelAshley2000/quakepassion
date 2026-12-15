@@ -1,3 +1,5 @@
+"""Tests of Q1 mover bounds."""
+
 test "Q1 contracted model bounds cannot cull real hull contacts" {
     bsp = Bsp(game="q1");
     normals = [Vec3(x=1.0), Vec3(x=-1.0), Vec3(y=1.0), Vec3(y=-1.0), Vec3(z=1.0), Vec3(z=-1.0)];

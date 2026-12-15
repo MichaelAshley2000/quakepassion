@@ -1,3 +1,5 @@
+"""Camera-facing archive sprites with explicit GPU ownership and depth testing."""
+
 import math;
 import struct;
 

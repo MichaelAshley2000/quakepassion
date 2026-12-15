@@ -1,3 +1,5 @@
+"""Prefabs drawn from Quake III's q3dm4, The Place of Many Deaths."""
+
 glob Q3DM4: str = "q3:q3dm4",
      Q3DM4_LIGHT: list[str] = ["monster_zombie", "monster_ogre"],
      Q3DM4_HEAVY: list[str] = ["monster_hell_knight"];

@@ -1,3 +1,5 @@
+"""Stepping onto (and off) a platform eases the view up the step, as each game's client does."""
+
 def halfspace(normal: Vec3, distance: float) -> HullCell;
 
 test "a move reports the height of the step it climbed" {

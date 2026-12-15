@@ -1,3 +1,5 @@
+"""The level's monster total and kill tally."""
+
 def roster_world(game: str, kinds: list[str]) -> World;
 
 test "Q1 counts its bosses among the level's monsters" {

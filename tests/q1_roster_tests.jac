@@ -1,3 +1,5 @@
+"""Tests of Q1 roster."""
+
 def floor_map -> CollisionMap;
 
 test "scrag flies toward the player without falling and fires two spikes" {

@@ -1,3 +1,5 @@
+"""Tests of map mechanics."""
+
 def box_volume -> CollisionMap;
 
 test "directional triggers only fire for players facing along them" {

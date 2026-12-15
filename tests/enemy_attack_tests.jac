@@ -1,3 +1,5 @@
+"""Tests of enemy attack."""
+
 test "melee opponents must approach before damage and cannot attack through walls" {
     world = World();
     player = Player(pos=Vec3(x=200.0));

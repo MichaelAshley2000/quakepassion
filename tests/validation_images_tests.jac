@@ -1,3 +1,5 @@
+"""Golden PNG scanlines exercise validation independently of game assets."""
+
 import struct;
 import tempfile;
 import zlib;

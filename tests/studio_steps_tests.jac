@@ -1,3 +1,5 @@
+"""A floor and a door of two brushes, with a player start between them."""
+
 def room -> Scene;
 
 test "a recipe is its commands apart at semicolons, and a step's line takes the map" {

@@ -1,3 +1,5 @@
+"""Working text out for the toolkit, with nothing drawn."""
+
 def row_starts(text: str, widths: list[int], room: int) -> list[int];
 def row_of(starts: list[int], place: int) -> int;
 def row_span(text: str, starts: list[int], row: int) -> tuple[int, int];

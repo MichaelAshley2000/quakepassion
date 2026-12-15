@@ -1,3 +1,5 @@
+"""Tests of ogre attack."""
+
 test "ogre grenade waits for shoot3 and uses monster blast strength" {
     rule = enemy_rule("q1", "monster_ogre_marksman");
     assert rule is not None;

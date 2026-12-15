@@ -1,3 +1,5 @@
+"""The files an entity's fields name."""
+
 def sound_file(game: str, value: str) -> str;
 def model_file(value: str) -> str;
 def needed_files(game: str, fields: dict[str, str]) -> list[tuple[str, str]];

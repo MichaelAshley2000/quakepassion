@@ -1,3 +1,5 @@
+"""Transforms of an essence that keep what it is but blur where it came from."""
+
 import math;
 def copy_graph(atlas: LevelGraph) -> LevelGraph;
 def turned(point: Vec3, mirror: bool, turns: int) -> Vec3;

@@ -1,3 +1,5 @@
+"""Sculpted models: shapes as signed distances, joined smoothly and made a mesh."""
+
 import math;
 
 node Prim {

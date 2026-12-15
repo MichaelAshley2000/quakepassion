@@ -1,3 +1,5 @@
+"""Effects gallery: one still frame per game with every effect kind posed in view at fixed ages."""
+
 import math;
 
 glob GALLERY_MAPS: list[str] = ["q1:e1m1", "q2:base1", "q3:q3dm1"];

@@ -1,3 +1,5 @@
+"""Look at a level from given places, by eye:"""
+
 import os;
 import math;
 def report_light(app: App);

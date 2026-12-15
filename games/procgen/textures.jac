@@ -1,3 +1,5 @@
+"""Wall textures: one recipe for each family of surface, and a walk that chooses a texture's family."""
+
 import math;
 
 obj Paint {

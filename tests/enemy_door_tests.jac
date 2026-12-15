@@ -1,3 +1,5 @@
+"""Tests of enemy door."""
+
 test "living enemies open automatic doors across games without player proximity" {
     for game in ["q1", "q2", "q3"] {
         fixture = DoorFixture();

@@ -1,3 +1,5 @@
+"""The studio's 2D drawing surface."""
+
 import os;
 
 import from raylib {

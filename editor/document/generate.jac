@@ -1,3 +1,5 @@
+"""Brushes that make more of themselves when the level is built."""
+
 import math;
 
 glob DUPLICATOR_KEYS: list[str] = [

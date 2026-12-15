@@ -1,3 +1,5 @@
+"""The player's body noises and landings."""
+
 walker CrashLand {
     has game: str,
         speed: float,

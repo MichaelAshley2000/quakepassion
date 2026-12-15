@@ -1,3 +1,5 @@
+"""Prefabs drawn from e2m5, the Wizard's Manse."""
+
 glob E2M5: str = "q1:e2m5";
 
 glob E2M5_FOES: FoeMix = FoeMix(

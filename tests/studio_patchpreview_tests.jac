@@ -1,3 +1,5 @@
+"""An arch three points across and three along: up over a crown and down."""
+
 def arch -> list[Vec3];
 
 test "a grid of points has its edges along its rows and down its columns" {

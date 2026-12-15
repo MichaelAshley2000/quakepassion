@@ -1,3 +1,5 @@
+"""The studio's interface toolkit on its own: every widget in one window."""
+
 import os;
 
 import from raylib {

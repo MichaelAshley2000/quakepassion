@@ -1,3 +1,5 @@
+"""Skies: Quake II's and Quake III's sky boxes, six square sides about the eye."""
+
 import math;
 
 glob SKY_SIDES: list[str] = ["rt", "lf", "bk", "ft", "up", "dn"],

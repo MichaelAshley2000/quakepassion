@@ -1,3 +1,5 @@
+"""Tests of trail."""
+
 test "the player drops a crumb when the last goes out of sight, and Q2 monsters follow them" {
     world = World();
     player = Player(health=100, pos=Vec3(z=22.0));

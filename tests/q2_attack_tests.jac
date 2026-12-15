@@ -1,3 +1,5 @@
+"""Start one of a monster's attack sequences by name, as its decision would."""
+
 def start_sequence(enemy: Opponent, name: str, target: Vec3) -> AttackProfile;
 def run_sequence(world: World, enemy: Opponent, player: Player, seconds: float);
 def refire_soldier(kind: str, skill: int, seed: int = 1) -> Opponent;

@@ -1,3 +1,5 @@
+"""Level teardown destroys the last level's whole graph."""
+
 def area(index: int) -> BspArea;
 
 def hull_tree -> HullCell;

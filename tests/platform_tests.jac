@@ -1,3 +1,5 @@
+"""Tests of platform."""
+
 def platform_fixture(game: str = "q2", named: bool = False) -> DoorFixture;
 
 def ride(fixture: DoorFixture, player: Player, dt: float);

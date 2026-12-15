@@ -1,3 +1,5 @@
+"""Run frames until the scripted steps are played, and so many more."""
+
 def play(stage: Stage, source: UiSource, more: int = 1);
 
 def flown(stage: Stage, canvas: TraceCanvas, words: str) -> int;

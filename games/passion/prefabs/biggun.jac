@@ -1,3 +1,5 @@
+"""Prefabs drawn from Quake II's biggun, the Big Gun."""
+
 glob BIGGUN: str = "q2:biggun";
 
 glob BIGGUN_FOES: FoeMix = FoeMix(

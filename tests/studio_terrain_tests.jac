@@ -1,3 +1,5 @@
+"""Tests of the studio's terrain."""
+
 def near(a: float, b: float) -> bool;
 
 test "heights are kept as a field and read back" {

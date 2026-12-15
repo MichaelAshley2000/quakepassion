@@ -1,3 +1,5 @@
+"""Tests of campaign."""
+
 test "key gates consume a key once and counters persist partial progress" {
     inventory = Inventory();
     gate = Signal(relay=True, key="key_data_cd", once=True);

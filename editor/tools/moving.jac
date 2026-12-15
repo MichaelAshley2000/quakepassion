@@ -1,3 +1,5 @@
+"""Materials that move, played in the browser."""
+
 obj MovingPictures(StudioTool) {
     has playing: bool = False,
         clock: float = 0.0,

@@ -1,3 +1,5 @@
+"""GPU-resident geometry through rlgl's vertex array API."""
+
 import struct;
 
 import from raylib {

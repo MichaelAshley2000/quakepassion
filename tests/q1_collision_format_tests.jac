@@ -1,3 +1,5 @@
+"""Minimal BSP29 fixtures test collision lump validation without game assets."""
+
 import struct;
 
 def collision_bsp(clip: bytes, head: int = 0, vis_offset: int = -1) -> bytes;

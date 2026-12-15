@@ -1,3 +1,5 @@
+"""Prefabs drawn from Quake II's power2, the Reactor."""
+
 glob POWER2: str = "q2:power2";
 
 glob POWER2_FOES: FoeMix = FoeMix(

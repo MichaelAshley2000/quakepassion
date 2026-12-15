@@ -1,3 +1,5 @@
+"""Q3 bot goals after be_ai_goal.c."""
+
 import math;
 
 glob AVOID_MINIMUM_TIME: float = 10.0,

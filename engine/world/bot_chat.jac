@@ -1,3 +1,5 @@
+"""What Q3 bots say, after be_ai_chat.c and ai_chat.c."""
+
 glob TIME_BETWEENCHATTING: float = 25.0,
      CHATMESSAGE_RECENTTIME: float = 20.0,
      MAX_MESSAGE_SIZE: int = 256,

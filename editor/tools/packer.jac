@@ -1,3 +1,5 @@
+"""A project packed to give away."""
+
 import os;
 
 obj PackList {

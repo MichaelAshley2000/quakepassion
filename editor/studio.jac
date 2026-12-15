@@ -1,3 +1,5 @@
+"""The studio: QuakePassion's editing mode."""
+
 import math;
 import os;
 import time;

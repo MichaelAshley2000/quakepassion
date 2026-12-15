@@ -1,3 +1,5 @@
+"""3D vector math. Pure objects, pure speed — no OSP here on purpose."""
+
 import math;
 
 obj Vec3 {

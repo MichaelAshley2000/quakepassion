@@ -1,3 +1,5 @@
+"""The games' files the web app serves to the page, read from the installed games' folders."""
+
 import os;
 
 glob GAME_FOLDERS: dict[str, list[str]] = {"q1": ["id1"], "q2": ["baseq2"], "q3": ["baseq3"]};

@@ -1,3 +1,5 @@
+"""Sounds brought in and made what the games play."""
+
 import struct;
 
 obj Sound {

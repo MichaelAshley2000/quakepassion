@@ -1,3 +1,5 @@
+"""Quake 3 Area Awareness System files (maps/*.aas)."""
+
 import struct;
 
 glob TRAVEL_INVALID: int = 1,

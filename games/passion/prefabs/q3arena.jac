@@ -1,3 +1,5 @@
+"""Stretches shared by Quake III's arenas, each made for one arena by what it is given."""
+
 glob Q3_HEALTH: str = "item_health_large",
      Q3_ARMOR: str = "item_armor_combat";
 def arena_foe(

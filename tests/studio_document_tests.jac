@@ -1,3 +1,5 @@
+"""Tests of the studio's document."""
+
 glob LUMP: str = "{\n\"classname\" \"worldspawn\"\n\"message\" \"the Slipgate Complex\"\n}\n"
     + "{\n\"classname\" \"info_player_start\"\n\"origin\" \"480 -352 88\"\n\"angle\" \"90\"\n}\n"
     + "{\n\"classname\" \"func_door\"\n\"model\" \"*1\"\n\"targetname\" \"t3\"\n}\n"

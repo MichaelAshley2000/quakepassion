@@ -1,3 +1,5 @@
+"""Prefabs drawn from Quake II's boss1, the Inner Chamber."""
+
 glob BOSS1: str = "q2:boss1";
 
 glob BOSS1_FOES: FoeMix = FoeMix(

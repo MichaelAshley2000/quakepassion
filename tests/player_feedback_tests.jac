@@ -1,3 +1,5 @@
+"""The player's own weapons, damage and movement."""
+
 def pf_floor -> CollisionMap;
 
 def pf_armed(game: str) -> tuple[Player, CombatState];

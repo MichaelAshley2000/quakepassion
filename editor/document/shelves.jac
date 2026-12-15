@@ -1,3 +1,5 @@
+"""A shelf of the library as rows: files kept in folders, each folder a heading that opens and shuts."""
+
 obj ShelfRow {
     has key: str,
         text: str,

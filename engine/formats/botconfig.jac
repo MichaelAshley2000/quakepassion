@@ -1,3 +1,5 @@
+"""botlib's configurations read from precompiled bot scripts."""
+
 glob MAX_INVENTORYVALUE: int = 999999;
 
 obj TokenCursor {

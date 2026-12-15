@@ -1,3 +1,5 @@
+"""The areas a Quake II or Quake III map is cut into, and what closed area portals seal off."""
+
 node AreaMap {
     has first: int = 1,
         areas: list[MapArea] = [],
